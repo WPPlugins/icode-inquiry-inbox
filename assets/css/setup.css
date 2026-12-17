@@ -1,0 +1,24 @@
+/* iCode Inquiry Inbox – setup screen. */
+.iib-setup .iib-setup__inner{max-width:720px;margin:0 auto}
+.iib-setup .iib-setup__head{display:flex;gap:16px;align-items:center;margin-bottom:24px}
+.iib-setup .iib-setup__mark{flex:none;width:56px;height:56px}
+.iib-setup .iib-setup__card{background:#fff;border:1px solid #e3e6eb;border-radius:12px;padding:24px 28px}
+.iib-setup fieldset{margin:0 0 28px;padding:0;border:0}
+.iib-setup legend{font-size:16px;font-weight:600;margin-bottom:12px;padding:0}
+.iib-setup .iib-choice{display:flex;gap:12px;align-items:flex-start;border:1px solid #e3e6eb;border-radius:10px;padding:14px 16px;margin-bottom:8px;cursor:pointer;transition:border-color 120ms,background-color 120ms}
+.iib-setup .iib-choice:hover{border-color:#c9ced6}
+.iib-setup .iib-choice input{margin-top:2px;accent-color:#1d5fd1}
+.iib-setup .iib-choice:has(input:checked){border-color:#1d5fd1;box-shadow:0 0 0 1px #1d5fd1;background:#eef4fe}
+.iib-setup .iib-choice:has(input:focus-visible){box-shadow:0 0 0 2px #fff,0 0 0 4px #1d5fd1}
+.iib-setup .iib-choice small{display:block;color:#5b6474;margin-top:2px;font-size:13px}
+.iib-setup code{display:block;padding:10px 12px;margin:8px 0;white-space:pre-wrap;word-break:break-all;background:#fff;border:1px solid #e3e6eb;border-radius:8px;font-size:13px}
+.iib-setup .iib-consent-help{background:#f5f6f8;border-radius:10px;padding:12px 16px;margin-top:8px;font-size:13px}
+.iib-setup .iib-consent-help p{margin:6px 0}
+.iib-setup .iib-consent-help[hidden]{display:none}
+.iib-setup select{min-height:40px;min-width:140px;border-radius:8px;border-color:#e3e6eb}
+.iib-setup .iib-setup__submit{min-height:44px;padding:0 20px;border-radius:8px;background:#1d5fd1;border-color:#1d5fd1;font-size:14px;font-weight:600}
+.iib-setup .iib-setup__submit:hover{background:#174ead;border-color:#174ead}
+.iib-setup .description{color:#5b6474;margin-top:12px}
+.iib-setup .iib-setup__hint{margin:-4px 0 12px;color:#5b6474}
+.iib-setup .iib-setup__grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0 8px}
+@media (prefers-reduced-motion:reduce){.iib-setup .iib-choice{transition:none}}

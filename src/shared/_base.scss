@@ -1,0 +1,1056 @@
+// Inquiry Inbox design tokens and shared components.
+// Tokens are CSS custom properties scoped to the plugin root (.iib-wrap), so a theme or
+// another plugin cannot change them by accident and admins can override them on purpose.
+// SCSS variables below only point at the custom properties.
+
+$iib-bg: var(--iib-bg);
+$iib-surface: var(--iib-surface);
+$iib-text: var(--iib-text);
+$iib-muted: var(--iib-text-2);
+$iib-border: var(--iib-border);
+$iib-border-soft: var(--iib-border-soft);
+$iib-bg-soft: var(--iib-bg);
+$iib-accent: var(--iib-accent);
+$iib-accent-tint: var(--iib-accent-tint);
+$iib-danger: var(--iib-danger);
+$iib-success: var(--iib-success);
+$iib-radius: var(--iib-radius);
+$iib-radius-card: var(--iib-radius-card);
+$iib-dur: var(--iib-dur);
+
+$bp-tablet: 768px;
+$bp-split: 960px;
+
+@mixin iib-tokens {
+	// Colours.
+	--iib-bg: #f5f6f8;
+	--iib-surface: #fff;
+	--iib-border: #e3e6eb;
+	--iib-border-soft: #eef0f3;
+	--iib-text: #161b26;
+	--iib-text-2: #5b6474;
+	--iib-accent: #1d5fd1;
+	--iib-accent-hover: #174ead;
+	--iib-accent-tint: #eef4fe;
+	--iib-overdue: #8a3a06;
+	--iib-overdue-bg: #fef3e7;
+	--iib-overdue-border: #f6d4ae;
+	--iib-waiting: #475467;
+	--iib-waiting-bg: #f0f2f5;
+	--iib-success: #137454;
+	--iib-success-bg: #e5f3ee;
+	--iib-danger: #b42318;
+	--iib-danger-bg: #fef0ee;
+	// Shape and rhythm (4/8 spacing).
+	--iib-radius: 8px;
+	--iib-radius-card: 12px;
+	--iib-radius-pill: 999px;
+	--iib-space-1: 4px;
+	--iib-space-2: 8px;
+	--iib-space-3: 12px;
+	--iib-space-4: 16px;
+	--iib-space-5: 24px;
+	--iib-space-6: 32px;
+	// Type scale 12/14/16/20/26.
+	--iib-fs-xs: 12px;
+	--iib-fs-sm: 14px;
+	--iib-fs-md: 16px;
+	--iib-fs-lg: 20px;
+	--iib-fs-xl: 26px;
+	--iib-font: -apple-system, blinkmacsystemfont, "Segoe UI", roboto, "Helvetica Neue", arial, sans-serif;
+	--iib-shadow-card: 0 2px 8px rgba(17, 29, 51, 0.035), 0 12px 28px rgba(17, 29, 51, 0.025);
+	--iib-shadow-pop: 0 8px 24px rgba(22, 27, 38, 0.12);
+	--iib-focus: 0 0 0 3px #80adff;
+	--iib-dim: #667085;
+	--iib-outline: #cfd6e2;
+	--iib-red: #c95b4b;
+	--iib-dur: 120ms;
+
+	position: relative;
+}
+
+// Modals render outside the plugin root and need the tokens too.
+.iib-modal {
+	@include iib-tokens;
+
+	font-family: var(--iib-font);
+	color: var(--iib-text);
+
+	.components-modal__header-heading { font-size: var(--iib-fs-lg); font-weight: 700; }
+}
+
+.iib-wrap {
+	@include iib-tokens;
+
+	margin: 0 0 0 -20px;
+	padding: var(--iib-space-5) var(--iib-space-6) var(--iib-space-6);
+	background: var(--iib-bg);
+	min-height: calc(100vh - 32px);
+	color: var(--iib-text);
+	font-family: var(--iib-font);
+	font-size: var(--iib-fs-sm);
+	line-height: 1.45;
+
+	*, *::before, *::after { box-sizing: border-box; }
+
+	@media (max-width: 782px) {
+		margin-left: -10px;
+		padding: var(--iib-space-4) var(--iib-space-3) var(--iib-space-5);
+		min-height: calc(100vh - 46px);
+	}
+
+	// Visible focus everywhere (keyboard only).
+	:focus { outline: none; }
+
+	:focus-visible,
+	.components-button:focus-visible {
+		outline: 3px solid #80adff;
+		outline-offset: 2px;
+		box-shadow: none;
+	}
+
+	h1, h2, h3, h4 { color: var(--iib-text); }
+
+	@media (prefers-reduced-motion: reduce) {
+		*, *::before, *::after {
+			transition-duration: 0ms !important;
+			animation-duration: 0ms !important;
+		}
+	}
+}
+
+// WP admin around the plugin pages uses the same background.
+body.iib-screen #wpwrap,
+body.iib-screen #wpcontent { background: #f5f6f8; }
+body.iib-screen #wpfooter { display: none; }
+
+.iib-loading {
+	color: $iib-muted;
+	padding: 24px;
+}
+
+.iib-muted { color: $iib-muted; }
+
+// Page header shared by inbox, reports and settings.
+.iib-wrap .iib-page-title,
+.iib-page-title {
+	margin: 0;
+	padding: 0;
+	font-size: var(--iib-fs-xl);
+	line-height: 1.25;
+	font-weight: 700;
+	letter-spacing: -0.01em;
+}
+
+.iib-wrap .iib-page-subtitle,
+.iib-page-subtitle {
+	margin: var(--iib-space-1) 0 0;
+	font-size: var(--iib-fs-sm);
+	color: $iib-muted;
+}
+
+// Cards.
+.iib-card {
+	background: var(--iib-surface);
+	border: 1px solid var(--iib-border);
+	border-radius: var(--iib-radius-card);
+	box-shadow: var(--iib-shadow-card);
+}
+
+// Buttons: keep WP components, align them with the tokens.
+.iib-wrap .components-button {
+	border-radius: var(--iib-radius);
+	font-family: inherit;
+	transition: background-color var(--iib-dur), border-color var(--iib-dur), color var(--iib-dur);
+
+	&.is-primary {
+		background: var(--iib-accent);
+		color: #fff;
+		font-weight: 600;
+
+		&:hover:not(:disabled) { background: var(--iib-accent-hover); }
+	}
+
+	&.is-secondary {
+		box-shadow: inset 0 0 0 1px var(--iib-border);
+		color: var(--iib-text);
+		background: var(--iib-surface);
+		font-weight: 600;
+
+		&:hover:not(:disabled) {
+			box-shadow: inset 0 0 0 1px #c9ced6;
+			background: #fafbfc;
+			color: var(--iib-text);
+		}
+	}
+
+	&.is-tertiary,
+	&.is-link { color: var(--iib-accent); }
+
+	&.is-destructive.is-tertiary { color: var(--iib-danger); }
+}
+
+.iib-btn.components-button {
+	min-height: 40px;
+	padding: 0 var(--iib-space-4);
+}
+
+.iib-btn--sm.components-button {
+	min-height: 32px;
+	padding: 0 var(--iib-space-3);
+}
+
+// Chips and pills.
+.iib-chip {
+	display: inline-flex;
+	align-items: center;
+	padding: 3px 9px;
+	border-radius: var(--iib-radius-pill);
+	font-size: var(--iib-fs-xs);
+	line-height: 16px;
+	font-weight: 600;
+	white-space: nowrap;
+	background: var(--iib-waiting-bg);
+	color: var(--iib-text);
+}
+
+.iib-chip--channel {
+	background: var(--iib-surface);
+	box-shadow: inset 0 0 0 1px var(--iib-border);
+	font-weight: 500;
+}
+
+.iib-channel-unknown { color: $iib-muted; }
+
+.iib-status-new { background: #e8f0fd; color: #1d5fd1; }
+.iib-status-in_progress { background: #eef0f3; color: #475467; }
+.iib-status-offer_sent { background: #f1ecfb; color: #5b3ba8; }
+.iib-status-won { background: #e5f3ee; color: #1f6b52; }
+.iib-status-lost { background: #eef0f3; color: #5b6474; }
+.iib-status-spam { background: #fcebea; color: #9b2820; }
+
+.iib-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	padding: 3px 10px;
+	border-radius: var(--iib-radius-pill);
+	font-size: var(--iib-fs-xs);
+	line-height: 16px;
+	font-weight: 600;
+	white-space: nowrap;
+
+	&.is-waiting { background: var(--iib-waiting-bg); color: var(--iib-waiting); }
+
+	&.is-overdue {
+		background: var(--iib-overdue-bg);
+		color: var(--iib-overdue);
+		box-shadow: inset 0 0 0 1px var(--iib-overdue-border);
+	}
+
+	&.is-followup { background: #f1ecfb; color: #5b3ba8; }
+	&.is-won { background: #e5f3ee; color: #1f6b52; }
+}
+
+.iib-waiting {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	font-size: var(--iib-fs-xs);
+	color: $iib-muted;
+
+	&.is-overdue {
+		color: var(--iib-overdue);
+		font-weight: 600;
+	}
+}
+
+.iib-waiting__dot {
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: #c3c8d0;
+
+	.is-overdue & { background: var(--iib-overdue); }
+}
+
+.iib-avatar {
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: var(--iib-waiting-bg);
+	color: var(--iib-text);
+	font-size: 10px;
+	font-weight: 600;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+}
+
+.iib-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex: none;
+}
+
+// Segmented control (also used as tabs inside forms).
+.iib-segmented {
+	display: inline-flex;
+	padding: 2px;
+	gap: 2px;
+	border-radius: var(--iib-radius);
+	background: var(--iib-waiting-bg);
+
+	button {
+		appearance: none;
+		border: 0;
+		background: transparent;
+		color: $iib-muted;
+		padding: 6px 12px;
+		min-height: 32px;
+		border-radius: 6px;
+		cursor: pointer;
+		font: inherit;
+		font-size: var(--iib-fs-xs);
+		font-weight: 600;
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		transition: background-color var(--iib-dur), color var(--iib-dur);
+
+		&:hover { color: var(--iib-text); }
+
+		&[aria-selected="true"],
+		&[aria-checked="true"] {
+			background: var(--iib-surface);
+			color: var(--iib-text);
+			box-shadow: 0 1px 2px rgba(22, 27, 38, 0.08);
+		}
+	}
+}
+
+// Native selects in toolbars.
+.iib-select {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: var(--iib-fs-xs);
+	color: $iib-muted;
+
+	select {
+		min-height: 32px;
+		border: 1px solid var(--iib-border);
+		border-radius: var(--iib-radius);
+		background-color: var(--iib-surface);
+		color: var(--iib-text);
+		font-size: var(--iib-fs-xs);
+		font-weight: 600;
+		padding: 0 28px 0 10px;
+	}
+}
+
+.iib-check {
+	width: 18px;
+	height: 18px;
+	margin: 0;
+	border-radius: 4px;
+	border-color: #b4bac5;
+	accent-color: var(--iib-accent);
+	cursor: pointer;
+}
+
+// Skeletons (no spinners).
+@keyframes iib-shimmer {
+	0% { background-position: -200px 0; }
+	100% { background-position: 200px 0; }
+}
+
+.iib-skel {
+	display: block;
+	border-radius: 6px;
+	background: linear-gradient(90deg, #eceef2 0, #f5f6f8 50%, #eceef2 100%);
+	background-size: 400px 100%;
+	animation: iib-shimmer 1.2s linear infinite;
+
+	&--chip { width: 72px; height: 22px; border-radius: var(--iib-radius-pill); }
+	&--name { width: 40%; height: 16px; }
+	&--title { width: 55%; height: 22px; }
+	&--box { width: 100%; height: 120px; border-radius: 12px; }
+	&--tile { height: 58px; border-radius: 10px; }
+	&--line { width: 80%; height: 14px; margin-top: 10px; }
+	&--short { width: 40%; height: 12px; margin-top: 10px; }
+	&--text { width: 60px; height: 12px; }
+	&--value { width: 48px; height: 28px; margin: 10px 0; }
+	&--block { width: 100%; height: 200px; }
+}
+
+// Empty states.
+.iib-empty {
+	padding: var(--iib-space-6) var(--iib-space-5);
+	text-align: center;
+	color: $iib-muted;
+
+	p { margin: 0 0 var(--iib-space-2); }
+}
+
+.iib-empty__title {
+	color: var(--iib-text);
+	font-size: var(--iib-fs-md);
+	font-weight: 600;
+}
+
+.iib-empty__mark { margin: 0 auto var(--iib-space-3); display: block; }
+
+.iib-empty__actions {
+	display: flex;
+	gap: var(--iib-space-2);
+	justify-content: center;
+	flex-wrap: wrap;
+	margin-top: var(--iib-space-4) !important;
+}
+
+// Toasts.
+.iib-snackbar {
+	position: fixed;
+	left: 50%;
+	bottom: 24px;
+	transform: translateX(-50%);
+	z-index: 100000;
+}
+
+.screen-reader-text { /* WP core class, repeated for the PWA page. */
+	clip: rect(1px, 1px, 1px, 1px);
+	clip-path: inset(50%);
+	height: 1px;
+	width: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	word-wrap: normal !important;
+}
+
+// WordPress form controls inside the plugin: sentence-case labels, 8px radius.
+.iib-wrap,
+.iib-modal {
+	.components-base-control__label,
+	.components-input-control__label,
+	.components-base-control label.components-base-control__label {
+		text-transform: none !important;
+		font-size: var(--iib-fs-xs, 12px) !important;
+		font-weight: 600 !important;
+		color: var(--iib-text, #161b26);
+		margin-bottom: 6px;
+	}
+
+	.components-base-control__help { font-size: var(--iib-fs-xs, 12px); color: var(--iib-text-2, #5b6474); }
+
+	.components-input-control__backdrop {
+		border-color: var(--iib-border, #e3e6eb) !important;
+		border-radius: var(--iib-radius, 8px) !important;
+	}
+
+	.components-text-control__input,
+	.components-textarea-control__input,
+	.components-select-control__input {
+		border-radius: var(--iib-radius, 8px) !important;
+	}
+
+	.components-text-control__input,
+	.components-textarea-control__input {
+		border-color: var(--iib-border, #e3e6eb);
+		min-height: 40px;
+		font-size: var(--iib-fs-sm, 14px);
+	}
+}
+
+// Admin notices WordPress places inside the plugin pages.
+.iib-wrap .notice {
+	margin: 0 auto var(--iib-space-4);
+	max-width: 1440px;
+	border: 1px solid var(--iib-border);
+	border-left-width: 4px;
+	border-radius: var(--iib-radius);
+	box-shadow: none;
+	padding: var(--iib-space-2) var(--iib-space-4);
+
+	p { margin: 0.4em 0; display: flex; flex-wrap: wrap; align-items: center; gap: var(--iib-space-2) var(--iib-space-4); }
+
+	&.notice-info { border-left-color: var(--iib-accent); }
+	&.notice-warning { border-left-color: #c47a0b; }
+
+	.button-primary {
+		min-height: 36px;
+		line-height: 34px;
+		border-radius: var(--iib-radius);
+		background: var(--iib-accent);
+		border-color: var(--iib-accent);
+	}
+}
+
+.iib-grid-2,
+.iib-grid-3 {
+	display: grid;
+	gap: var(--iib-space-3);
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.iib-form {
+	display: flex;
+	flex-direction: column;
+	gap: var(--iib-space-3);
+
+	.components-base-control { margin: 0; }
+}
+
+.iib-form__actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--iib-space-2);
+	margin-top: var(--iib-space-2);
+}
+
+.iib-new-inquiry__intro { margin: 0; }
+.iib-new-inquiry__source { align-self: flex-start; flex-wrap: wrap; }
+
+
+// ---------------------------------------------------------------------------
+// V3 shell: product bar, page head, KPI cards, icon buttons, panels, states.
+// ---------------------------------------------------------------------------
+.iib-icon,
+.iib-wrap .components-button svg.iib-icon,
+.components-popover svg.iib-icon { flex: none; display: block; fill: none !important; }
+
+.iib-skel-row { display: flex; gap: 8px; margin-top: 10px; }
+
+// Product bar (rendered by PHP above the React root).
+.iib-topbar {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	min-height: 60px;
+	margin: calc(-1 * var(--iib-space-5)) calc(-1 * var(--iib-space-6)) var(--iib-space-6);
+	padding: 0 var(--iib-space-6);
+	background: var(--iib-surface);
+	border-bottom: 1px solid var(--iib-border);
+
+	@media (max-width: 782px) {
+		margin: calc(-1 * var(--iib-space-4)) calc(-1 * var(--iib-space-3)) var(--iib-space-4);
+		padding: 0 var(--iib-space-3);
+		min-height: 56px;
+	}
+}
+
+.iib-topbar__brand {
+	display: inline-flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--iib-text);
+	font-weight: 700;
+	font-size: var(--iib-fs-sm);
+	text-decoration: none;
+
+	img { border-radius: 8px; display: block; }
+
+	&:hover, &:focus { color: var(--iib-text); }
+}
+
+.iib-topbar__hotel {
+	padding: 3px 10px;
+	border: 1px solid var(--iib-outline);
+	border-radius: var(--iib-radius-pill);
+	font-size: 11px;
+	font-weight: 600;
+	color: var(--iib-text);
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	max-width: 220px;
+
+	@media (max-width: 600px) { display: none; }
+}
+
+.iib-topbar__spacer { flex: 1; }
+
+.iib-topbar__forms {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+	color: var(--iib-text-2);
+	max-width: 440px;
+	text-decoration: none;
+
+	span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+	.iib-icon { width: 16px; height: 16px; }
+
+	&.is-ok .iib-icon { color: var(--iib-success); }
+	&.is-warning { color: var(--iib-overdue); font-weight: 600; }
+
+	@media (max-width: 960px) { display: none; }
+}
+
+.iib-topbar__bell {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	border: 1px solid var(--iib-border);
+	border-radius: 10px;
+	background: var(--iib-surface);
+	color: var(--iib-text);
+
+	&:hover, &:focus { color: var(--iib-accent); border-color: #c9ced6; }
+}
+
+.iib-topbar__badge {
+	position: absolute;
+	top: -6px;
+	right: -6px;
+	min-width: 18px;
+	height: 18px;
+	padding: 0 5px;
+	border-radius: 9px;
+	background: var(--iib-accent);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	line-height: 18px;
+	text-align: center;
+	box-shadow: 0 0 0 2px var(--iib-surface);
+}
+
+// Avatars.
+.iib-avatar {
+	width: 26px;
+	height: 26px;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.02em;
+
+	&--me {
+		width: 32px;
+		height: 32px;
+		background: #f1ecfb;
+		color: #5b3ba8;
+		font-size: 11px;
+	}
+
+	&--none { background: transparent; box-shadow: inset 0 0 0 1px var(--iib-border); color: var(--iib-dim); }
+}
+
+// Page head.
+.iib-pagehead {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--iib-space-4);
+	margin-bottom: var(--iib-space-5);
+	flex-wrap: wrap;
+}
+
+.iib-pagehead__text { min-width: 0; flex: 1 1 360px; }
+
+.iib-pagehead__actions {
+	display: flex;
+	align-items: center;
+	gap: var(--iib-space-2);
+	flex-wrap: wrap;
+}
+
+.iib-wrap .iib-eyebrow,
+.iib-eyebrow {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0 0 6px;
+	color: var(--iib-accent);
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+
+	&::before {
+		content: "";
+		width: 6px;
+		height: 6px;
+		border-radius: 50%;
+		background: currentColor;
+	}
+}
+
+.iib-wrap .iib-page-subtitle,
+.iib-page-subtitle { margin-top: 6px; }
+
+// Buttons.
+.iib-btn.components-button { min-height: 40px; border-radius: 10px; }
+.iib-wrap .components-button.is-secondary,
+.iib-wrap .components-button.is-secondary:not(:disabled) {
+	border: 0;
+	box-shadow: inset 0 0 0 1px var(--iib-border);
+	color: var(--iib-text);
+}
+
+.iib-btn--icon-text.components-button {
+	gap: 8px;
+
+	.iib-icon { margin: 0; }
+}
+
+.iib-wrap .iib-btn--soft.components-button.is-secondary {
+	background: var(--iib-accent-tint);
+	color: var(--iib-accent);
+	box-shadow: inset 0 0 0 1px #d6e4fb;
+
+	&:hover:not(:disabled) { background: #e2ecfd; color: var(--iib-accent); }
+}
+
+.iib-push-on { position: relative; }
+
+.iib-push-on__dot {
+	width: 7px;
+	height: 7px;
+	border-radius: 50%;
+	background: var(--iib-success);
+}
+
+.iib-iconbtn,
+.iib-wrap .components-button.iib-iconbtn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 40px;
+	height: 40px;
+	min-width: 40px;
+	padding: 0;
+	border: 1px solid var(--iib-border);
+	border-radius: 10px;
+	background: var(--iib-surface);
+	color: var(--iib-text);
+	cursor: pointer;
+	box-shadow: none;
+
+	&:hover { border-color: #c9ced6; background: #fafbfc; }
+
+	&.is-pressed { background: var(--iib-accent-tint); color: var(--iib-accent); border-color: #d6e4fb; }
+}
+
+// KPI cards.
+.iib-kpis {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: var(--iib-space-4);
+	margin-bottom: var(--iib-space-5);
+
+	@media (max-width: 1100px) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--iib-space-3); }
+}
+
+.iib-kpi {
+	appearance: none;
+	display: flex;
+	flex-direction: column;
+	align-items: stretch;
+	text-align: left;
+	min-width: 0;
+	padding: 18px var(--iib-space-4) 16px;
+	background: var(--iib-surface);
+	border: 1px solid var(--iib-border);
+	border-radius: var(--iib-radius-card);
+	box-shadow: var(--iib-shadow-card);
+	font: inherit;
+	color: var(--iib-text);
+
+	&:is(button) {
+		cursor: pointer;
+		transition: border-color var(--iib-dur), box-shadow var(--iib-dur);
+
+		&:hover { border-color: #c9ced6; }
+	}
+
+	&.is-warning {
+		background: #fffaf3;
+		border-color: var(--iib-overdue-border);
+
+		.iib-kpi__value { color: var(--iib-overdue); }
+	}
+}
+
+.iib-kpi__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.iib-kpi__label { font-size: 13px; font-weight: 600; color: var(--iib-text-2); }
+.iib-kpi__icon { color: var(--iib-text-2); }
+
+.iib-kpi__value {
+	margin: 10px 0 12px;
+	font-size: var(--iib-fs-xl);
+	line-height: 1.1;
+	font-weight: 700;
+	letter-spacing: -0.02em;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.iib-kpi__trend {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	font-size: var(--iib-fs-xs);
+	color: var(--iib-text-2);
+}
+
+// Panels (cards with a header).
+.iib-panel {
+	background: var(--iib-surface);
+	border: 1px solid var(--iib-border);
+	border-radius: var(--iib-radius-card);
+	box-shadow: var(--iib-shadow-card);
+}
+
+.iib-panel__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--iib-space-3);
+	padding: var(--iib-space-4) var(--iib-space-5) 0;
+
+	h2, h3 { margin: 0; font-size: var(--iib-fs-md); font-weight: 700; }
+}
+
+.iib-panel__body { padding: var(--iib-space-4) var(--iib-space-5) var(--iib-space-5); }
+
+// Notes (info / success / warning).
+.iib-note {
+	display: flex;
+	gap: 10px;
+	align-items: flex-start;
+	padding: 12px 14px;
+	border-radius: 10px;
+	border: 1px solid #d6e4fb;
+	background: var(--iib-accent-tint);
+	color: var(--iib-text);
+	font-size: 13px;
+
+	.iib-icon { color: var(--iib-accent); margin-top: 1px; }
+	p { margin: 0; }
+
+	&.is-success { border-color: #c8e6da; background: #f1f9f5; .iib-icon { color: var(--iib-success); } }
+	&.is-warning { border-color: var(--iib-overdue-border); background: var(--iib-overdue-bg); .iib-icon { color: var(--iib-overdue); } }
+}
+
+// Empty / error states.
+.iib-empty__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 52px;
+	height: 52px;
+	margin: 0 auto var(--iib-space-3);
+	border-radius: 14px;
+	background: var(--iib-accent-tint);
+	border: 1px solid #d6e4fb;
+	color: var(--iib-accent);
+}
+
+.iib-error-state {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	padding: var(--iib-space-5);
+	border: 1px solid #f3c7c1;
+	border-radius: var(--iib-radius-card);
+	background: #fef5f4;
+	color: #9b2820;
+	text-align: center;
+
+	p { margin: 0; }
+	.iib-btn { margin-top: var(--iib-space-3); }
+}
+
+.iib-error-state__title { font-size: var(--iib-fs-md); font-weight: 700; }
+
+// Outline chip (channel) and select-like controls.
+.iib-chip--outline {
+	background: var(--iib-surface);
+	color: var(--iib-text);
+	box-shadow: inset 0 0 0 1px var(--iib-outline);
+}
+
+.iib-select select,
+.iib-wrap .iib-select select {
+	min-height: 40px;
+	border-radius: 10px;
+	font-size: 13px;
+	font-weight: 500;
+	padding: 0 32px 0 12px;
+}
+
+kbd,
+.iib-wrap kbd {
+	display: inline-block;
+	min-width: 18px;
+	padding: 1px 5px;
+	border: 1px solid var(--iib-outline);
+	border-bottom-width: 2px;
+	border-radius: 5px;
+	background: var(--iib-surface);
+	font-family: ui-monospace, Consolas, monospace;
+	font-size: 11px;
+	line-height: 16px;
+	text-align: center;
+	color: var(--iib-text);
+}
+
+// Show/hide toggles (inbox detail, settings).
+.iib-disclosure,
+.iib-wrap .iib-disclosure {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+	min-height: 36px;
+	margin-top: var(--iib-space-2);
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--iib-accent);
+	font: inherit;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+
+	&[aria-expanded="true"] .iib-icon { transform: rotate(180deg); }
+}
+
+// Help panel in the product bar (0.7.0).
+.iib-help {
+	position: relative;
+
+	&__toggle {
+		display: inline-flex;
+		align-items: center;
+		gap: 6px;
+		height: 40px;
+		padding: 0 12px;
+		border: 1px solid var(--iib-border);
+		border-radius: 10px;
+		background: var(--iib-surface);
+		color: var(--iib-text);
+		font-size: 13px;
+		font-weight: 600;
+		cursor: pointer;
+		list-style: none;
+
+		&::-webkit-details-marker { display: none; }
+		&::marker { content: ""; }
+		&:hover { color: var(--iib-accent); border-color: #c9ced6; }
+		&:focus-visible { outline: none; box-shadow: var(--iib-focus); }
+
+		@media (max-width: 600px) {
+			padding: 0;
+			width: 40px;
+			justify-content: center;
+			span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+		}
+	}
+
+	&[open] .iib-help__toggle { color: var(--iib-accent); border-color: var(--iib-accent); }
+
+	&__panel {
+		position: absolute;
+		right: 0;
+		top: calc(100% + 8px);
+		z-index: 100000;
+		width: 320px;
+		max-width: calc(100vw - 24px);
+		padding: var(--iib-space-4);
+		background: var(--iib-surface);
+		border: 1px solid var(--iib-border);
+		border-radius: var(--iib-radius-card);
+		box-shadow: var(--iib-shadow-pop);
+		font-size: 13px;
+		color: var(--iib-text);
+
+		@media (max-width: 600px) { position: fixed; left: 12px; right: 12px; top: 112px; width: auto; }
+	}
+
+	&__agency {
+		margin: calc(-1 * var(--iib-space-4)) calc(-1 * var(--iib-space-4)) var(--iib-space-3);
+		padding: var(--iib-space-4);
+		border-top: 4px solid var(--iib-agency, var(--iib-accent));
+		border-radius: var(--iib-radius-card) var(--iib-radius-card) 0 0;
+		background: var(--iib-bg);
+	}
+
+	&__logo { display: block; max-height: 40px; max-width: 180px; width: auto; margin-bottom: 8px; }
+	&__managed { margin: 0 0 6px; font-weight: 700; font-size: 14px; }
+	&__contact { margin: 0 0 10px; padding: 0; list-style: none; li { margin: 2px 0; } }
+	&__support.button { margin-top: 2px; }
+
+	&__links ul, &__partner ul { margin: 0; padding: 0; list-style: none; }
+	&__links li, &__partner li { margin: 0; }
+	&__links a, &__partner a, &__partner button.button-link {
+		display: block;
+		padding: 7px 0;
+		color: var(--iib-accent);
+		text-decoration: none;
+		&:hover { text-decoration: underline; }
+	}
+	&__partner { margin-top: var(--iib-space-3); padding-top: var(--iib-space-3); border-top: 1px solid var(--iib-border-soft); }
+	&__partner h3 { margin: 0 0 4px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--iib-text-2); }
+	&__version { margin: var(--iib-space-3) 0 0; color: var(--iib-dim); font-size: 12px; }
+}
+.iib-topbar__demo {
+	padding: 4px 10px;
+	border-radius: var(--iib-radius-pill);
+	background: var(--iib-overdue-bg);
+	color: var(--iib-overdue);
+	font-size: 12px;
+	font-weight: 700;
+	text-decoration: none;
+	white-space: nowrap;
+	&:hover, &:focus { color: var(--iib-overdue); text-decoration: underline; }
+}
+.iib-help__support.button.button-primary { background: var(--iib-agency, var(--iib-accent)); border-color: var(--iib-agency, var(--iib-accent)); }
+
+// Pro hints (only without Inquiry Inbox Pro).
+.iib-prohint {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 6px 10px;
+	margin: 12px 0 0;
+	padding: 10px 12px;
+	border: 1px dashed var(--iib-border, #e3e6eb);
+	border-radius: 10px;
+	color: var(--iib-text-2, #475467);
+	font-size: 13px;
+}
+.iib-prohint__badge {
+	display: inline-block;
+	padding: 1px 7px;
+	border-radius: 999px;
+	background: var(--iib-accent-tint, #eef4ff);
+	color: var(--iib-accent, #1d5fd1);
+	font-size: 11px;
+	font-weight: 700;
+	letter-spacing: .02em;
+}
+.iib-upsell {
+	display: flex;
+	align-items: flex-start;
+	gap: 12px;
+	margin: 0 0 16px;
+	padding: 12px 16px;
+	border: 1px solid var(--iib-border, #e3e6eb);
+	border-radius: 12px;
+	background: #fff;
+
+	p { margin: 0; flex: 1; }
+	.iib-upsell__close { margin: -6px -8px 0 0; }
+}

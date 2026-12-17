@@ -1,0 +1,17 @@
+{
+  "_comment": "Tested version range per supported form plugin. Read by Health\\Compatibility (plugin) and bin/check-form-plugin-versions.mjs (CI). Raise tested_max after the nightly workflow passed with a new version.",
+  "updated": "2026-11-20",
+  "plugins": {
+    "cf7":          { "label": "Contact Form 7",   "wporg": "contact-form-7", "files": ["contact-form-7/wp-contact-form-7.php"], "hooks": ["wpcf7_before_send_mail"], "tested_min": "5.2",    "tested_max": "6.2.5",   "tested": "real" },
+    "wpforms":      { "label": "WPForms",          "wporg": "wpforms-lite",   "files": ["wpforms-lite/wpforms.php", "wpforms/wpforms.php"], "hooks": ["wpforms_process_complete"], "tested_min": "1.6", "tested_max": "2.0.5.1", "tested": "real" },
+    "elementor":    { "label": "Elementor Pro Forms", "wporg": "",            "files": ["elementor-pro/elementor-pro.php"], "hooks": ["elementor_pro/forms/new_record"], "tested_min": "3.0", "tested_max": "3.99", "tested": "simulated" },
+    "gravityforms": { "label": "Gravity Forms",    "wporg": "",               "files": ["gravityforms/gravityforms.php"], "hooks": ["gform_after_submission"], "tested_min": "2.5", "tested_max": "2.9.99", "tested": "simulated" },
+    "fluentforms":  { "label": "Fluent Forms",     "wporg": "fluentform",     "files": ["fluentform/fluentform.php"], "hooks": ["fluentform/submission_inserted"], "tested_min": "5.0", "tested_max": "6.2.17", "tested": "real" },
+    "forminator":   { "label": "Forminator",       "wporg": "forminator",     "files": ["forminator/forminator.php"], "hooks": ["forminator_custom_form_submit_before_set_fields"], "tested_min": "1.15", "tested_max": "1.58.6", "tested": "real" },
+    "ninjaforms":   { "label": "Ninja Forms",      "wporg": "ninja-forms",    "files": ["ninja-forms/ninja-forms.php"], "hooks": ["ninja_forms_after_submission"], "tested_min": "3.0", "tested_max": "3.16.1", "tested": "real" },
+    "metform":      { "label": "MetForm",          "wporg": "metform",        "files": ["metform/metform.php"], "hooks": ["metform_after_store_form_data"], "tested_min": "3.0", "tested_max": "4.3.5", "tested": "real" },
+    "sureforms":    { "label": "SureForms",        "wporg": "sureforms",      "files": ["sureforms/sureforms.php"], "hooks": ["srfm_submission_accepted"], "tested_min": "2.12.9", "tested_max": "2.14.1", "tested": "real" },
+    "formidable":   { "label": "Formidable Forms", "wporg": "formidable",     "files": ["formidable/formidable.php"], "hooks": ["frm_after_create_entry"], "tested_min": "6.0", "tested_max": "7.1.1", "tested": "real" },
+    "everestforms": { "label": "Everest Forms",    "wporg": "everest-forms",  "files": ["everest-forms/everest-forms.php"], "hooks": ["everest_forms_process_complete"], "tested_min": "3.0", "tested_max": "3.6.5", "tested": "real" }
+  }
+}

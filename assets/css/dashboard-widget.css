@@ -1,0 +1,12 @@
+/* iCode Inquiry Inbox – dashboard widget. */
+#inquiry_inbox_dashboard .iib-dw-tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:12px}
+#inquiry_inbox_dashboard .iib-dw-tile{background:#f6f7f7;border-radius:6px;padding:8px 10px}
+#inquiry_inbox_dashboard .iib-dw-tile span{display:block;font-size:12px;color:#646970}
+#inquiry_inbox_dashboard .iib-dw-tile strong{font-size:20px;line-height:1.4}
+#inquiry_inbox_dashboard ul{margin:0}
+#inquiry_inbox_dashboard li{display:flex;justify-content:space-between;gap:8px;padding:6px 0;border-top:1px solid #f0f0f1;margin:0}
+#inquiry_inbox_dashboard .is-overdue{color:#d63638;font-weight:600}
+#inquiry_inbox_dashboard .iib-dw-health{margin:0 0 12px;padding:8px 10px;border-radius:6px;border-left:4px solid #dba617;background:#fcf9e8}
+#inquiry_inbox_dashboard .iib-dw-health.is-error{border-left-color:#d63638;background:#fcf0f1}
+#inquiry_inbox_dashboard .iib-dw-health p{margin:0 0 4px}
+#inquiry_inbox_dashboard .iib-dw-health ul li{display:block;border:0;padding:2px 0}

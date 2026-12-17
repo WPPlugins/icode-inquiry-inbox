@@ -1,0 +1,18 @@
+{
+	"name": "inquiry-inbox",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Inquiry Inbox \u2013 captures form submissions, segments them and shows a Needs reply work list.",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build shared=./src/shared/index.js inbox=./src/inbox/index.js settings=./src/settings/index.js --output-path=build && npm run build:tracker",
+		"build:tracker": "terser assets/js/iib-source.js --compress --mangle --output assets/js/iib-source.min.js",
+		"start": "wp-scripts start shared=./src/shared/index.js inbox=./src/inbox/index.js settings=./src/settings/index.js --output-path=build",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:php": "composer exec phpcs"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.0.0",
+		"terser": "^5.31.0"
+	}
+}

@@ -1,0 +1,3453 @@
+# Copyright (C) 2026 iCode Marketing
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: iCode Inquiry Inbox 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/inquiry-inbox\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-09T08:28:14+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: icode-inquiry-inbox\n"
+
+#. Plugin Name of the plugin
+#: icode-inquiry-inbox.php
+msgid "iCode Inquiry Inbox"
+msgstr ""
+
+#. Description of the plugin
+#: icode-inquiry-inbox.php
+msgid "Every form inquiry in one inbox: from all your form plugins, sorted into segments, with a reply list, reply templates and the source of each inquiry."
+msgstr ""
+
+#. Author of the plugin
+#: icode-inquiry-inbox.php
+msgid "iCode Marketing"
+msgstr ""
+
+#. Author URI of the plugin
+#: icode-inquiry-inbox.php
+msgid "https://icode-marketing.com/de"
+msgstr ""
+
+#: icode-inquiry-inbox.php:36
+msgid "iCode Inquiry Inbox is waiting."
+msgstr ""
+
+#: icode-inquiry-inbox.php:37
+msgid "The old version Inquiry Inbox 0.x is still active. Deactivate it (do not delete it yet): iCode Inquiry Inbox then takes over all inquiries and settings automatically. After that you can delete the old version."
+msgstr ""
+
+#: icode-inquiry-inbox.php:39
+msgid "Go to Plugins"
+msgstr ""
+
+#: includes/Adapters/AdapterRegistry.php:116
+msgid "Entered manually"
+msgstr ""
+
+#: includes/Adapters/AdapterRegistry.php:119
+#: includes/Capture/FormCapture.php:212
+#: src/inbox/components/DetailPanel.js:251
+#: src/settings/FormPluginsTab.js:406
+msgid "Captured from email"
+msgstr ""
+
+#: includes/Adapters/AdapterRegistry.php:122
+msgid "Universal capture"
+msgstr ""
+
+#: includes/Adapters/AdapterRegistry.php:123
+msgid "Inbound webhook"
+msgstr ""
+
+#: includes/Adapters/AdapterRegistry.php:124
+#: includes/Capture/FormCapture.php:222
+msgid "Developer API"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:89
+msgid "You are not allowed to export inquiries."
+msgstr ""
+
+#. translators: %s: timezone, e.g. Europe/Berlin
+#: includes/Admin/CsvExport.php:158
+#, php-format
+msgid "Received (%s)"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:159
+#: includes/Privacy/PersonalData.php:142
+#: src/inbox/components/BulkBar.js:63
+#: src/inbox/components/DetailPanel.js:358
+#: src/inbox/components/FilterBar.js:48
+#: src/inbox/components/ListToolbar.js:19
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:160
+#: includes/Notifications/NewInquiryNotifier.php:141
+#: includes/Privacy/PersonalData.php:138
+#: src/inbox/components/BulkBar.js:77
+#: src/inbox/components/DetailPanel.js:367
+#: src/inbox/components/FilterBar.js:47
+#: src/inbox/components/ListToolbar.js:18
+#: src/inbox/components/NewInquiry.js:87
+msgid "Segment"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:161
+msgid "Assigned to"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:162
+#: includes/Capture/InquiryService.php:395
+#: includes/Notifications/NewInquiryNotifier.php:138
+#: includes/Privacy/PersonalData.php:122
+#: src/inbox/components/NewInquiry.js:76
+#: src/inbox/components/ViewTabs.js:34
+#: src/settings/SegmentEditor.js:97
+msgid "Name"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:163
+#: includes/Attribution/ChannelClassifier.php:39
+#: includes/Capture/InquiryService.php:401
+#: includes/Notifications/NewInquiryNotifier.php:139
+#: includes/Privacy/PersonalData.php:126
+#: src/inbox/components/DetailPanel.js:267
+#: src/inbox/components/NewInquiry.js:79
+msgid "Email"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:164
+#: includes/Attribution/ChannelClassifier.php:44
+#: includes/Capture/InquiryService.php:368
+#: includes/Capture/InquiryService.php:407
+#: includes/Notifications/NewInquiryNotifier.php:140
+#: includes/Privacy/PersonalData.php:130
+#: src/inbox/components/NewInquiry.js:12
+#: src/inbox/components/NewInquiry.js:77
+#: src/settings/SettingsApp.js:441
+msgid "Phone"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:165
+#: includes/Notifications/NewInquiryNotifier.php:142
+#: includes/Segmentation/Industries.php:43
+#: src/inbox/components/DetailPanel.js:415
+#: src/inbox/components/NewInquiry.js:82
+msgid "Arrival / date"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:166
+#: includes/Notifications/NewInquiryNotifier.php:143
+#: src/inbox/components/DetailPanel.js:416
+#: src/inbox/components/NewInquiry.js:83
+msgid "Departure"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:167
+#: includes/Notifications/NewInquiryNotifier.php:144
+#: src/inbox/components/DetailPanel.js:418
+#: src/inbox/components/InquiryList.js:238
+#: src/inbox/components/InquiryList.js:241
+#: src/inbox/components/NewInquiry.js:84
+msgid "Guests"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:168
+#: includes/Capture/InquiryService.php:413
+#: includes/Privacy/PersonalData.php:134
+#: src/inbox/components/ReplyComposer.js:128
+#: src/settings/SegmentEditor.js:161
+msgid "Message"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:169
+#: includes/Notifications/NewInquiryNotifier.php:146
+#: includes/Privacy/PersonalData.php:118
+#: src/inbox/components/FilterBar.js:50
+#: src/settings/FormPluginsTab.js:65
+msgid "Form"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:170
+msgid "Form plugin"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:171
+msgid "Channel (last touch)"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:172
+msgid "Channel (first touch)"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:173
+#: includes/Privacy/PersonalData.php:150
+#: src/inbox/components/FilterBar.js:116
+#: src/inbox/components/SourceCard.js:12
+#: src/inbox/components/SourceCard.js:56
+msgid "Campaign"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:176
+#: src/inbox/components/SourceCard.js:15
+msgid "Referrer"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:177
+#: includes/Privacy/PersonalData.php:154
+#: src/inbox/components/FilterBar.js:117
+#: src/inbox/components/SourceCard.js:16
+#: src/inbox/components/SourceCard.js:59
+#: src/inbox/components/SourceCard.js:81
+msgid "Landing page"
+msgstr ""
+
+#. translators: %s: timezone
+#: includes/Admin/CsvExport.php:180
+#, php-format
+msgid "First reply (%s)"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:181
+msgid "Response time (minutes)"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:182
+#: src/inbox/components/DetailPanel.js:419
+#: src/inbox/components/WonValueModal.js:32
+msgid "Value"
+msgstr ""
+
+#: includes/Admin/CsvExport.php:183
+#: src/inbox/components/WonValueModal.js:43
+msgid "Currency"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:51
+#: includes/Admin/Menu.php:65
+#: includes/Admin/Menu.php:66
+#: includes/Admin/Menu.php:74
+#: includes/Admin/Menu.php:115
+#: includes/Privacy/PersonalData.php:198
+#: src/inbox/App.js:368
+#: src/inbox/components/Header.js:90
+msgid "Inquiries"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:68
+#: src/inbox/components/FilterBar.js:13
+#: src/inbox/components/Header.js:132
+#: src/inbox/components/InquiryList.js:26
+msgid "Today"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:69
+#: src/inbox/components/Header.js:139
+msgid "This week"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:70
+#: src/inbox/components/Header.js:146
+msgid "Unanswered"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:71
+msgid "Median first response (30 days)"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:81
+msgid "Waiting longest"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:96
+msgid "All caught up! Every inquiry has been answered."
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:99
+#: includes/Admin/MigrationScreen.php:188
+msgid "Open inbox"
+msgstr ""
+
+#: includes/Admin/DashboardWidget.php:101
+msgid "Reports"
+msgstr ""
+
+#. translators: %d: number of form plugins
+#: includes/Admin/DashboardWidget.php:120
+#, php-format
+msgid "Error with %d form plugin"
+msgid_plural "Errors with %d form plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of form plugins
+#: includes/Admin/DashboardWidget.php:122
+#, php-format
+msgid "Warning for %d form plugin"
+msgid_plural "Warnings for %d form plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/DashboardWidget.php:131
+#: includes/Health/HealthService.php:337
+msgid "Open form plugins"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/Admin/DashboardWidget.php:144
+#: src/shared/format.js:84
+#, php-format,js-format
+msgid "%d min"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#: includes/Admin/DashboardWidget.php:149
+#: src/shared/format.js:91
+#, php-format,js-format
+msgid "%1$d h %2$d min"
+msgstr ""
+
+#. translators: 1: hours, 2: minutes
+#. translators: %d: hours
+#: includes/Admin/DashboardWidget.php:149
+#: src/shared/format.js:93
+#, php-format,js-format
+msgid "%d h"
+msgstr ""
+
+#. translators: 1: days, 2: hours
+#: includes/Admin/DashboardWidget.php:152
+#: src/shared/format.js:99
+#, php-format,js-format
+msgid "%1$d d %2$d h"
+msgstr ""
+
+#: includes/Admin/DemoMode.php:64
+#: includes/Admin/Topbar.php:98
+msgid "End demo mode (removes the sample data)"
+msgstr ""
+
+#: includes/Admin/DemoMode.php:64
+msgid "Start demo mode (sample data)"
+msgstr ""
+
+#: includes/Admin/DemoMode.php:73
+#: includes/Admin/MigrationScreen.php:197
+#: includes/Admin/SetupScreen.php:86
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:31
+msgid "Help and contact"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:33
+msgid "Help"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:37
+msgid "Your agency"
+msgstr ""
+
+#. translators: %s: agency name
+#: includes/Admin/HelpPanel.php:42
+#: includes/Notifications/Mailer.php:178
+#, php-format
+msgid "Managed by %s"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:55
+msgid "Ask for support"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:61
+msgid "Check form plugins"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:64
+msgid "Open setup again"
+msgstr ""
+
+#: includes/Admin/HelpPanel.php:74
+msgid "Quick help"
+msgstr ""
+
+#: includes/Admin/Menu.php:84
+#: includes/Admin/Menu.php:132
+msgid "Inquiry Inbox settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:84
+#: includes/Admin/Menu.php:106
+#: src/settings/SettingsApp.js:78
+#: src/settings/SettingsApp.js:504
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Menu.php:86
+msgid "Set up Inquiry Inbox"
+msgstr ""
+
+#: includes/Admin/Menu.php:86
+msgid "Setup"
+msgstr ""
+
+#: includes/Admin/Menu.php:105
+msgid "Inbox"
+msgstr ""
+
+#: includes/Admin/Menu.php:160
+#: src/inbox/components/InquiryList.js:314
+#: src/inbox/components/ListToolbar.js:84
+msgid "Loading…"
+msgstr ""
+
+#: includes/Admin/Menu.php:161
+msgid "Inquiry Inbox needs JavaScript."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:47
+#: includes/Admin/MigrationScreen.php:168
+msgid "Update to Inquiry Inbox 1.0"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:47
+msgid "Update to 1.0"
+msgstr ""
+
+#. translators: %d: number of devices
+#: includes/Admin/MigrationScreen.php:75
+#, php-format
+msgid "Phone alerts on %d device"
+msgid_plural "Phone alerts on %d devices"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/MigrationScreen.php:79
+msgid "Slack, Teams or Telegram alerts"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:82
+msgid "Escalation steps and teams"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:86
+msgid "Own inquiry fields"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:89
+msgid "Field mapping of forms"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:93
+msgid "Universal capture or inbound webhook"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:97
+msgid "Webhook for new inquiries"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:101
+msgid "Agency features (agency mode, client overview, connections)"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:121
+msgid "Data moved to the 1.0 names"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:123
+msgid "Some tables existed twice; the old ones were kept and nothing was deleted. Please contact support."
+msgstr ""
+
+#. translators: %s: list of tables with rows
+#: includes/Admin/MigrationScreen.php:125
+#, php-format
+msgid "Inquiries, timeline, settings, users, roles and scheduled events were moved without copying. Rows: %s."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:132
+msgid "Inquiry Inbox Pro is active"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:132
+msgid "Install Inquiry Inbox Pro to keep these features"
+msgstr ""
+
+#. translators: %s: list of features
+#: includes/Admin/MigrationScreen.php:134
+#, php-format
+msgid "This site uses: %s. The settings and data are kept either way."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:139
+msgid "No Pro features in use"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:140
+msgid "Everything this site uses is part of the free Inquiry Inbox."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:145
+msgid "Scheduled checks"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:146
+msgid "The daily health check of the form plugins is scheduled."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:146
+msgid "The daily health check is not scheduled yet; it is added on the next page load."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:169
+msgid "Inquiry Inbox is now two plugins: the free Inquiry Inbox (inbox, all form plugins, segments, replies, privacy) and Inquiry Inbox Pro (team, alerts, escalation, reports, custom fields, webhooks, agency tools). Your data stays where it is."
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:172
+msgid "Done"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:173
+msgid "To do"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:174
+msgid "Note"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:187
+msgid "Checked – hide this notice"
+msgstr ""
+
+#: includes/Admin/MigrationScreen.php:189
+msgid "Command line: wp inquiry-inbox migrate --status"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:59
+msgid "Inquiry Inbox is ready. New form submissions from Contact Form 7 and WPForms will appear here automatically."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:66
+msgid "Your site timezone is still UTC+0, so received and reply times may look wrong. Choose your city (e.g. Berlin) as timezone."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:68
+msgid "Set the timezone"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:74
+msgid "Inquiry Inbox works out of the box. Take 30 seconds to pick your industry and cookie banner setting."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:76
+msgid "Finish setup"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:137
+msgid "Welcome to Inquiry Inbox"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:138
+msgid "Every form submission is now saved in one inbox, sorted and tagged with where it came from. Your forms stay as they are. Three quick questions:"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:147
+msgid "1. What kind of business is this?"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:148
+msgid "Pick one or more – e.g. Hotel and Event location. Each brings its segments, inquiry fields, reply templates (German and English), reply targets and report words. You can change this later without losing anything."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:161
+msgid "2. Does this site use a cookie consent banner?"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:164
+msgid "Yes"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:165
+msgid "Source tracking waits until the visitor accepts cookies."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:169
+msgid "No"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:170
+msgid "Source tracking starts immediately."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:178
+msgid "3. Currency for booking values"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:187
+msgid "Save and open the inbox"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:189
+msgid "You can change all of this later under Inquiries → Settings."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:213
+#: src/settings/SettingsApp.js:360
+msgid "Connect your banner in one step:"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:214
+#: src/settings/SettingsApp.js:361
+msgid "add this line to the code your banner runs when a visitor accepts the Statistics or Marketing category:"
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:216
+#: src/settings/SettingsApp.js:364
+msgid "Borlabs Cookie and Real Cookie Banner have an \"opt-in code\" field for this. For Cookiebot, Complianz and CookieYes, ready-made snippets are in README.md."
+msgstr ""
+
+#: includes/Admin/SetupScreen.php:217
+msgid "Until consent is given, inquiries are still saved; their source shows as \"No data\"."
+msgstr ""
+
+#. translators: 1: two plugin names, 2: number of further plugins
+#: includes/Admin/Topbar.php:60
+#, php-format
+msgid "%1$s and %2$d more"
+msgstr ""
+
+#. translators: %s: form plugin names, e.g. "WPForms, Contact Form 7"
+#: includes/Admin/Topbar.php:69
+#, php-format
+msgid "Forms connected: %s"
+msgstr ""
+
+#: includes/Admin/Topbar.php:75
+msgid "No form plugin found"
+msgstr ""
+
+#. translators: %d: number of inquiries
+#: includes/Admin/Topbar.php:81
+#, php-format
+msgid "%d inquiry needs a reply"
+msgid_plural "%d inquiries need a reply"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Admin/Topbar.php:84
+msgid "No inquiry needs a reply"
+msgstr ""
+
+#: includes/Admin/Topbar.php:98
+msgid "Demo mode"
+msgstr ""
+
+#. translators: %d: number of inquiries
+#: includes/Admin/UserCleanup.php:206
+#, php-format
+msgid "%d open inquiry is now unassigned"
+msgid_plural "%d open inquiries are now unassigned"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: segment names
+#: includes/Admin/UserCleanup.php:210
+#, php-format
+msgid "removed as default assignee of: %s"
+msgstr ""
+
+#: includes/Admin/UserCleanup.php:213
+msgid "removed from the alert team / escalation"
+msgstr ""
+
+#. translators: %s: user name
+#: includes/Admin/UserCleanup.php:217
+#, php-format
+msgid "Inquiry Inbox: %s was deleted."
+msgstr ""
+
+#. translators: %s: user name
+#: includes/Admin/UserCleanup.php:219
+#, php-format
+msgid "Inquiry Inbox: %s no longer has access to the inbox."
+msgstr ""
+
+#: includes/Admin/UserCleanup.php:225
+msgid "Show unassigned inquiries"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:35
+msgid "Paid search"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:36
+msgid "Paid social"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:37
+msgid "Organic search"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:38
+msgid "Organic social"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:40
+msgid "Referral"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:41
+msgid "Other campaign"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:42
+msgid "Direct"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:43
+msgid "No data"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:45
+#: includes/Capture/InquiryService.php:369
+#: src/inbox/components/NewInquiry.js:13
+msgid "Walk-in"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:46
+#: includes/Capture/InquiryService.php:370
+#: src/inbox/components/NewInquiry.js:14
+msgid "Email to the hotel"
+msgstr ""
+
+#: includes/Attribution/ChannelClassifier.php:47
+#: includes/Capture/InquiryService.php:371
+msgid "Other (offline)"
+msgstr ""
+
+#: includes/Capabilities.php:164
+msgid "Inquiry Agent"
+msgstr ""
+
+#: includes/Capture/EmailCapture.php:321
+msgid "Form notification"
+msgstr ""
+
+#: includes/Capture/InquiryService.php:378
+#: src/inbox/components/NewInquiry.js:40
+msgid "Please enter at least a name, an email address or a phone number."
+msgstr ""
+
+#: includes/Capture/InquiryService.php:381
+msgid "The email address is not valid."
+msgstr ""
+
+#: includes/Capture/InquiryService.php:387
+msgid "Departure is before arrival."
+msgstr ""
+
+#: includes/Capture/InquiryService.php:441
+msgid "This person has no access to the inbox."
+msgstr ""
+
+#: includes/Capture/InquiryService.php:468
+msgid "The inquiry could not be saved."
+msgstr ""
+
+#. translators: %d: number of inquiries
+#: includes/Cli/Command.php:54
+#, php-format
+msgid "Deleted %d demo inquiry."
+msgid_plural "Deleted %d demo inquiries."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Cli/Command.php:61
+msgid "Creating demo inquiries"
+msgstr ""
+
+#. translators: 1: number of inquiries, 2: number of months
+#: includes/Cli/Command.php:74
+#, php-format
+msgid "Created %1$d demo inquiries over %2$d months. Remove them with: wp inquiry-inbox demo-data --delete"
+msgstr ""
+
+#: includes/Connect/Payload.php:33
+msgid "The request body must be a JSON object."
+msgstr ""
+
+#: includes/Connect/Payload.php:39
+msgid "Either “email” or “phone” is required."
+msgstr ""
+
+#: includes/Connect/Payload.php:42
+msgid "“email” is not a valid email address."
+msgstr ""
+
+#: includes/Connect/Payload.php:45
+msgid "The request is too large (maximum 64 KB)."
+msgstr ""
+
+#: includes/Health/HealthService.php:129
+msgid "Last submission was not captured directly (saved from the email)."
+msgstr ""
+
+#: includes/Health/HealthService.php:130
+msgid "Last submission was not captured directly (the email could not be read)."
+msgstr ""
+
+#. translators: 1: days without inquiry, 2: usual number of inquiries in that time
+#: includes/Health/HealthService.php:138
+#, php-format
+msgid "No inquiry for %1$d day, usually about %2$s in that time."
+msgid_plural "No inquiry for %1$d days, usually about %2$s in that time."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of forms, 2: days
+#: includes/Health/HealthService.php:151
+#, php-format
+msgid "%1$d form has captured nothing for %2$d days although it usually gets inquiries."
+msgid_plural "%1$d forms have captured nothing for %2$d days although they usually get inquiries."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Health/HealthService.php:192
+msgid "The plugin is active but Inquiry Inbox does not detect it."
+msgstr ""
+
+#: includes/Health/HealthService.php:194
+msgid "No connection for this plugin is loaded."
+msgstr ""
+
+#. translators: %s: hook name
+#: includes/Health/HealthService.php:197
+#, php-format
+msgid "Inquiry Inbox is not connected to the hook %s."
+msgstr ""
+
+#. translators: %s: hook name
+#: includes/Health/HealthService.php:200
+#, php-format
+msgid "The hook %s no longer exists in this version of the plugin. New submissions may not be captured."
+msgstr ""
+
+#: includes/Health/HealthService.php:202
+msgid "The list of forms could not be read."
+msgstr ""
+
+#. translators: 1: installed version, 2: last tested version
+#: includes/Health/HealthService.php:205
+#, php-format
+msgid "Not yet checked with version %1$s (tested up to %2$s)."
+msgstr ""
+
+#. translators: 1: installed version, 2: oldest tested version
+#: includes/Health/HealthService.php:208
+#, php-format
+msgid "Version %1$s is older than the oldest tested version %2$s. Please update the plugin."
+msgstr ""
+
+#. translators: 1: plugin, 2: version
+#: includes/Health/HealthService.php:272
+#, php-format
+msgid "%1$s %2$s detected"
+msgstr ""
+
+#. translators: %s: plugin
+#: includes/Health/HealthService.php:275
+#, php-format
+msgid "%s deactivated or removed"
+msgstr ""
+
+#. translators: 1: plugin, 2: old version, 3: new version
+#: includes/Health/HealthService.php:277
+#, php-format
+msgid "%1$s updated from %2$s to %3$s"
+msgstr ""
+
+#: includes/Health/HealthService.php:281
+#: src/settings/FormPluginsTab.js:24
+msgid "OK"
+msgstr ""
+
+#: includes/Health/HealthService.php:282
+#: src/settings/FormPluginsTab.js:25
+msgid "Warning"
+msgstr ""
+
+#: includes/Health/HealthService.php:283
+#: src/settings/FormPluginsTab.js:26
+msgid "Error"
+msgstr ""
+
+#. translators: 1: plugin, 2: version, 3: result (OK, Warning, Error)
+#: includes/Health/HealthService.php:286
+#, php-format
+msgid "Check of %1$s %2$s: %3$s"
+msgstr ""
+
+#. translators: 1: plugin, 2: form name or ID
+#: includes/Health/HealthService.php:293
+#, php-format
+msgid "%1$s: submission of “%2$s” not captured directly, saved from the email"
+msgstr ""
+
+#. translators: 1: plugin, 2: form name or ID
+#: includes/Health/HealthService.php:295
+#, php-format
+msgid "%1$s: submission of “%2$s” not captured directly, the email could not be read"
+msgstr ""
+
+#: includes/Health/HealthService.php:333
+msgid "Inquiry Inbox: a form submission was not captured directly."
+msgstr ""
+
+#: includes/Health/HealthService.php:339
+msgid "Dismiss"
+msgstr ""
+
+#: includes/Health/HealthService.php:350
+msgid "Sorry, you are not allowed to do that."
+msgstr ""
+
+#: includes/Health/MissedCapture.php:204
+msgid "unknown form"
+msgstr ""
+
+#. translators: 1: plugin name, 2: form name, 3: plugin version, 4: date the version was first seen, 5: number of missed submissions
+#: includes/Health/MissedCapture.php:211
+#, php-format
+msgid "%1$s, form “%2$s”: %5$d submission reached Inquiry Inbox only through the notification email. Active version: %3$s (since %4$s)."
+msgid_plural "%1$s, form “%2$s”: %5$d submissions reached Inquiry Inbox only through the notification email. Active version: %3$s (since %4$s)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Health/MissedCapture.php:233
+msgid "The inquiry was saved from the notification email and is marked “Captured from email” in the inbox. Please check its details."
+msgstr ""
+
+#. translators: %s: form plugin name
+#: includes/Health/MissedCapture.php:237
+#, php-format
+msgid "The notification email could not be read, so no inquiry was saved. Please look at the latest entries in %s."
+msgstr ""
+
+#. translators: %s: form plugin name
+#: includes/Health/MissedCapture.php:253
+#, php-format
+msgid "Inquiry Inbox: %s submission not captured directly"
+msgstr ""
+
+#: includes/Health/MissedCapture.php:256
+msgid "This usually means the form plugin changed after an update. Open Settings → Form plugins and click “Check now”. If the problem stays, please send us the plugin name and version."
+msgstr ""
+
+#: includes/Notifications/Mailer.php:52
+msgid "Invalid recipient email address."
+msgstr ""
+
+#: includes/Notifications/Mailer.php:107
+msgid "The email could not be sent. Please check your mail setup (an SMTP plugin is recommended)."
+msgstr ""
+
+#. translators: 1: site name, 2: segment, 3: guest name
+#: includes/Notifications/NewInquiryNotifier.php:65
+#, php-format
+msgid "[%1$s] New inquiry: %2$s from %3$s"
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:72
+msgid "A new inquiry was assigned to you."
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:73
+msgid "A new inquiry has arrived and is not assigned to anyone yet."
+msgstr ""
+
+#. translators: 1: site name, 2: guest name
+#: includes/Notifications/NewInquiryNotifier.php:111
+#, php-format
+msgid "[%1$s] Inquiry from %2$s assigned to you"
+msgstr ""
+
+#. translators: %s: user name
+#: includes/Notifications/NewInquiryNotifier.php:117
+#, php-format
+msgid "%s assigned this inquiry to you."
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:118
+msgid "Someone"
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:137
+#: includes/Privacy/PersonalData.php:114
+#: src/inbox/components/ListToolbar.js:17
+msgid "Received"
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:145
+#: src/inbox/components/SourceCard.js:10
+#: src/inbox/components/SourceCard.js:57
+msgid "Source"
+msgstr ""
+
+#: includes/Notifications/NewInquiryNotifier.php:161
+msgid "Open and reply in the inbox:"
+msgstr ""
+
+#: includes/Notifications/ReplyService.php:215
+msgid "This inquiry has no valid email address. Please reply by phone and use \"Mark as replied\"."
+msgstr ""
+
+#: includes/Notifications/ReplyService.php:220
+msgid "Subject and message are required."
+msgstr ""
+
+#: includes/Notifications/ReplyState.php:60
+#: includes/Rest/BaseController.php:55
+msgid "Inquiry not found."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:70
+#: includes/Privacy/PersonalData.php:85
+#: includes/Privacy/PersonalData.php:252
+msgid "Inquiry Inbox"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:146
+#: src/inbox/components/FilterBar.js:49
+msgid "Channel"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:162
+msgid "IP address (anonymised)"
+msgstr ""
+
+#. translators: %s: form field label
+#: includes/Privacy/PersonalData.php:179
+#, php-format
+msgid "Form field: %s"
+msgstr ""
+
+#. translators: %s: date
+#: includes/Privacy/PersonalData.php:191
+#, php-format
+msgid "Reply sent %s"
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:234
+msgid "Inquiry Inbox: inquiries were anonymised. Name, email, phone, message, form fields, click IDs, notes and reply texts were removed; anonymous statistics (segment, channel, status, value, dates) were kept."
+msgstr ""
+
+#: includes/Privacy/PersonalData.php:251
+msgid "When you send us a message through a form on this website, we store your entries (for example name, email address, phone number, travel dates and message) so that we can answer your inquiry. We also store how you found our website (for example search engine, advertising campaign or referring website, as well as advertising click IDs), if you have agreed to this in our cookie settings. For this, a first-party cookie and browser storage entry named \"iib_attr\" is kept for up to 90 days. Your data is not shared with third parties by this function. You can request access to or deletion of your data at any time."
+msgstr ""
+
+#: includes/Rest/Formatter.php:199
+msgid "Former user"
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:266
+msgid "No inquiries selected."
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:362
+msgid "Invalid status."
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:383
+msgid "Please enter a valid amount."
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:398
+msgid "Invalid segment."
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:408
+msgid "This user has no access to the inbox."
+msgstr ""
+
+#: includes/Rest/InquiriesController.php:551
+msgid "The note is empty."
+msgstr ""
+
+#. translators: %d: number of problems
+#: includes/Rest/SettingsController.php:99
+#, php-format
+msgid "Nothing was saved. Please fix %d problem."
+msgid_plural "Nothing was saved. Please fix %d problems."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: position in the list
+#: includes/Rest/SettingsController.php:192
+#, php-format
+msgid "Segment no. %d has no name."
+msgstr ""
+
+#. translators: %s: segment name
+#: includes/Rest/SettingsController.php:198
+#, php-format
+msgid "Two segments are called \"%s\". Please use different names."
+msgstr ""
+
+#. translators: 1: segment name, 2: problem, e.g. the user "x" has no access to the inbox
+#: includes/Rest/SettingsController.php:204
+#, php-format
+msgid "Segment \"%1$s\": %2$s"
+msgstr ""
+
+#: includes/Rest/SettingsController.php:231
+#: src/settings/IndustryPanel.js:66
+msgid "Pick at least one industry."
+msgstr ""
+
+#. translators: %d: user ID
+#: includes/Rest/SettingsController.php:263
+#, php-format
+msgid "user #%d does not exist any more."
+msgstr ""
+
+#. translators: %s: user login
+#: includes/Rest/SettingsController.php:267
+#, php-format
+msgid "the user \"%s\" has no access to the inbox."
+msgstr ""
+
+#: includes/Rest/ViewsController.php:126
+#: src/inbox/components/ViewTabs.js:18
+msgid "Please give the view a name."
+msgstr ""
+
+#. translators: %s: view name
+#: includes/Rest/ViewsController.php:136
+#, php-format
+msgid "A view called \"%s\" already exists."
+msgstr ""
+
+#: includes/Rest/ViewsController.php:154
+msgid "You have reached the maximum of 30 saved views."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:34
+msgid "Hotel"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:35
+msgid "Room bookings, groups and meetings, celebrations, restaurant."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:40
+#: includes/Segmentation/Industries.php:53
+#: src/shared/vocab.js:8
+msgid "Booked"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:41
+#: includes/Segmentation/Industries.php:54
+#: src/shared/vocab.js:9
+msgid "Booking rate"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:42
+#: includes/Segmentation/Industries.php:55
+#: src/shared/vocab.js:10
+msgid "Booked value"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:47
+msgid "Event venue"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:48
+msgid "Weddings and private parties, corporate events, venue viewings."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:56
+msgid "Event date"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:60
+msgid "Trades / installer"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:61
+msgid "Quote requests, emergency service, maintenance, warranty claims."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:71
+msgid "Order placed"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:72
+msgid "Order rate"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:73
+#: includes/Segmentation/Industries.php:109
+msgid "Order value"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:74
+msgid "Preferred date"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:78
+msgid "Real estate agent"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:79
+msgid "Purchase and rental interest, valuations, viewings. CSV and webhook ready for CRMs."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:89
+msgid "Deal closed"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:90
+msgid "Closing rate"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:91
+msgid "Commission"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:92
+#: includes/Segmentation/Industries.php:139
+#: src/inbox/components/DetailPanel.js:415
+#: src/inbox/components/FilterBar.js:216
+#: src/inbox/components/FilterBar.js:219
+msgid "Date"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:96
+msgid "B2B / industry"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:97
+msgid "Requests for quotes (RFQ), technical questions, dealer inquiries, complaints."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:107
+msgid "Order won"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:108
+#: includes/Segmentation/Industries.php:137
+msgid "Win rate"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:110
+msgid "Delivery date"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:114
+msgid "Education / courses"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:115
+msgid "Course bookings, course advice, in-house training, cancellations."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:123
+msgid "Enrolled"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:124
+msgid "Enrolment rate"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:125
+msgid "Course fees"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:126
+msgid "Course start"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:130
+msgid "General business"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:131
+msgid "Sales inquiries, support, complaints, job applications."
+msgstr ""
+
+#: includes/Segmentation/Industries.php:136
+msgid "Won"
+msgstr ""
+
+#: includes/Segmentation/Industries.php:138
+msgid "Won value"
+msgstr ""
+
+#. translators: %s: entered value
+#: includes/Settings.php:144
+#, php-format
+msgid "General → Email address for new inquiries: \"%s\" is not a valid email address."
+msgstr ""
+
+#: includes/Status.php:32
+msgid "New"
+msgstr ""
+
+#: includes/Status.php:33
+msgid "In progress"
+msgstr ""
+
+#: includes/Status.php:34
+#: src/inbox/views.js:44
+msgid "Offer sent"
+msgstr ""
+
+#: includes/Status.php:36
+msgid "Lost"
+msgstr ""
+
+#: includes/Status.php:37
+#: src/inbox/components/BulkBar.js:102
+#: src/inbox/views.js:47
+msgid "Spam"
+msgstr ""
+
+#: includes/Status.php:47
+msgid "Booked/Won"
+msgstr ""
+
+#. translators: %s: field name
+#: includes/Support/UrlGuard.php:34
+#, php-format
+msgid "%s must start with https://"
+msgstr ""
+
+#. translators: %s: field name
+#: includes/Support/UrlGuard.php:38
+#, php-format
+msgid "%s is not a valid public address (private, local or unresolvable addresses are blocked)."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: response excerpt
+#: includes/Support/UrlGuard.php:91
+#, php-format
+msgid "The service answered with HTTP %1$d. %2$s"
+msgstr ""
+
+#: src/inbox/App.js:201
+msgid "Inquiry deleted."
+msgstr ""
+
+#: src/inbox/App.js:222
+msgid "View renamed."
+msgstr ""
+
+#: src/inbox/App.js:222
+msgid "View saved."
+msgstr ""
+
+#: src/inbox/App.js:231
+msgid "View deleted."
+msgstr ""
+
+#. translators: 1: number changed, 2: number failed
+#: src/inbox/App.js:243
+#, js-format
+msgid "%1$d changed, %2$d could not be changed."
+msgstr ""
+
+#. translators: %d: number of inquiries
+#: src/inbox/App.js:250
+#, js-format
+msgid "%d inquiry updated."
+msgid_plural "%d inquiries updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/App.js:351
+msgid "This is a test inquiry. You can delete it after trying the inbox."
+msgstr ""
+
+#: src/inbox/App.js:358
+msgid "Test inquiry created."
+msgstr ""
+
+#: src/inbox/App.js:368
+#: src/inbox/components/Header.js:89
+msgid "Daily workspace"
+msgstr ""
+
+#: src/inbox/App.js:371
+msgid "Connection temporarily unavailable"
+msgstr ""
+
+#: src/inbox/App.js:373
+msgid "Your inquiries are not affected."
+msgstr ""
+
+#: src/inbox/App.js:376
+#: src/inbox/App.js:453
+#: src/settings/SettingsApp.js:85
+msgid "Try again"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "Keyboard:"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "select"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "open"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "reply"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "tick"
+msgstr ""
+
+#: src/inbox/App.js:480
+msgid "search"
+msgstr ""
+
+#: src/inbox/App.js:499
+msgid "No inquiry selected"
+msgstr ""
+
+#: src/inbox/App.js:502
+msgid "Select an inquiry on the left to see the details."
+msgstr ""
+
+#: src/inbox/App.js:503
+msgid "Choose another view or remove the filters."
+msgstr ""
+
+#: src/inbox/App.js:515
+msgid "Inquiry saved."
+msgstr ""
+
+#. translators: 1: number, 2: what happened, e.g. "assigned to Anna"
+#: src/inbox/components/BulkBar.js:43
+#, js-format
+msgid "%1$s inquiry %2$s."
+msgid_plural "%1$s inquiries %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/BulkBar.js:49
+msgid "Bulk actions"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:50
+msgid "Clear selection"
+msgstr ""
+
+#. translators: %s: number of selected inquiries
+#: src/inbox/components/BulkBar.js:54
+#, js-format
+msgid "%s selected"
+msgstr ""
+
+#. translators: %s: status
+#: src/inbox/components/BulkBar.js:71
+#, js-format
+msgid "set to “%s”"
+msgstr ""
+
+#. translators: %s: segment
+#: src/inbox/components/BulkBar.js:85
+#, js-format
+msgid "moved to %s"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:90
+msgid "marked as read"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:91
+msgid "Mark read"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:93
+msgid "marked as unread"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:94
+msgid "Mark unread"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:97
+msgid "moved back to the inbox"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:98
+#: src/inbox/components/DetailPanel.js:210
+#: src/inbox/components/DetailPanel.js:351
+msgid "Not spam"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:101
+msgid "moved to spam"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:106
+msgid "Export selected"
+msgstr ""
+
+#: src/inbox/components/BulkBar.js:110
+#: src/inbox/components/DetailPanel.js:507
+#: src/inbox/components/NewInquiry.js:92
+#: src/inbox/components/ReplyComposer.js:145
+#: src/inbox/components/ViewTabs.js:48
+#: src/inbox/components/WonValueModal.js:51
+#: src/settings/SegmentEditor.js:306
+#: src/settings/SettingsApp.js:576
+msgid "Cancel"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:89
+#: src/inbox/components/DetailPanel.js:187
+msgid "Back"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:97
+msgid "Loading inquiry"
+msgstr ""
+
+#. translators: %s: status label
+#: src/inbox/components/DetailPanel.js:132
+#, js-format
+msgid "Status changed to %s."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:138
+#: src/inbox/components/DetailPanel.js:250
+#: src/inbox/components/InquiryList.js:156
+msgid "Anonymised"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:138
+#: src/inbox/components/InquiryList.js:156
+msgid "(no name)"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:143
+msgid "Contact details copied."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:145
+msgid "Could not copy. Please select the text by hand."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:172
+msgid "The form has no clear label for this field, so Inquiry Inbox chose it from the submitted values. Check it against “All form fields”."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:174
+msgid "Detected automatically"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:197
+msgid "More actions"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:207
+#: src/inbox/components/DetailPanel.js:349
+msgid "Moved back to the inbox."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:216
+msgid "Moved to spam."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:219
+msgid "Mark as spam"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:229
+msgid "Delete inquiry permanently"
+msgstr ""
+
+#. translators: 1: form name, 2: date and time, 3: inquiry number
+#: src/inbox/components/DetailPanel.js:239
+#, js-format
+msgid "%1$s · %2$s · #%3$s"
+msgstr ""
+
+#. translators: %s: duration
+#. translators: %s: duration like "2 h 10 min"
+#: src/inbox/components/DetailPanel.js:256
+#: src/inbox/components/InquiryList.js:150
+#: src/shared/Chips.js:56
+#, js-format
+msgid "waiting %s"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:274
+msgid "Call"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:278
+msgid "Copy name, email and phone"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:280
+msgid "Copy"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:291
+msgid "The form plugin did not pass this submission on directly, so it was saved from its notification email. Names, dates and the message may be incomplete – check them before you reply."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:292
+msgid "This inquiry was read from the notification email of a form without a direct connection. Names, dates and the message may be incomplete – check them before you reply."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:310
+#: src/inbox/components/DetailPanel.js:382
+msgid "Reply sent."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:318
+msgid "Actions"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:326
+msgid "No email address. Reply by phone and mark as replied."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:329
+msgid "Reply"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:338
+msgid "Marked as replied."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:341
+msgid "Mark as replied"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:371
+msgid "Segment changed."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:382
+msgid "Was this an offer?"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:389
+msgid "Status: Offer sent."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:392
+msgid "Yes, offer sent"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:395
+msgid "No, keep \"In progress\""
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:403
+msgid "Inquiry details"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:409
+msgid "Edit value"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:417
+msgid "Nights"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:420
+msgid "First reply"
+msgstr ""
+
+#. translators: %s: duration
+#: src/inbox/components/DetailPanel.js:425
+#, js-format
+msgid "after %s"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:430
+msgid "Open"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:439
+msgid "Message from the guest"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:445
+msgid "The guest's data was removed."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:445
+msgid "No message."
+msgstr ""
+
+#. translators: %d: number of form fields
+#: src/inbox/components/DetailPanel.js:457
+#, js-format
+msgid "All form fields (%d)"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:484
+msgid "Note added."
+msgstr ""
+
+#. translators: %s: status, e.g. Booked/Won
+#: src/inbox/components/DetailPanel.js:496
+#, js-format
+msgid "Marked as %s."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:503
+msgid "Delete this inquiry?"
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:504
+msgid "The inquiry and its timeline will be removed permanently. This cannot be undone."
+msgstr ""
+
+#: src/inbox/components/DetailPanel.js:519
+msgid "Delete"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:14
+#: src/inbox/components/InquiryList.js:27
+msgid "Yesterday"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:15
+msgid "Last 7 days"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:16
+msgid "Last 30 days"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:17
+msgid "This month"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:18
+msgid "Last month"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:71
+msgid "Find…"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:72
+msgid "Find an option"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:91
+msgid "only"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:96
+msgid "Nothing found."
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:118
+msgid "Arrival"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:128
+msgid "none"
+msgstr ""
+
+#. translators: 1: start date, 2: end date
+#: src/inbox/components/FilterBar.js:142
+#, js-format
+msgid "%1$s – %2$s"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:155
+msgid "Filters"
+msgstr ""
+
+#. translators: %d: number of selected values
+#: src/inbox/components/FilterBar.js:173
+#, js-format
+msgid "%d selected"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:231
+msgid "Any time"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:253
+msgid "Custom range"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:255
+msgid "From"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:259
+msgid "To"
+msgstr ""
+
+#. translators: %d: number of active filters
+#: src/inbox/components/FilterBar.js:273
+#, js-format
+msgid "More filters (%d)"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:274
+msgid "More filters"
+msgstr ""
+
+#: src/inbox/components/FilterBar.js:284
+msgid "Reset"
+msgstr ""
+
+#. translators: %s: filter, e.g. "Segment: Wedding"
+#: src/inbox/components/FilterBar.js:297
+#, js-format
+msgid "Remove filter %s"
+msgstr ""
+
+#: src/inbox/components/Header.js:15
+#: src/inbox/components/Header.js:23
+msgid "Good evening."
+msgstr ""
+
+#: src/inbox/components/Header.js:18
+msgid "Good morning."
+msgstr ""
+
+#: src/inbox/components/Header.js:21
+msgid "Good afternoon."
+msgstr ""
+
+#: src/inbox/components/Header.js:34
+msgid "New form submissions appear here automatically."
+msgstr ""
+
+#: src/inbox/components/Header.js:37
+#: src/inbox/components/InquiryList.js:108
+msgid "Every inquiry has been answered."
+msgstr ""
+
+#. translators: %s: number of inquiries
+#: src/inbox/components/Header.js:41
+#, js-format
+msgid "%s inquiry is waiting for a reply"
+msgid_plural "%s inquiries are waiting for a reply"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of overdue inquiries
+#: src/inbox/components/Header.js:52
+#, js-format
+msgid ", %s of them over its reply target"
+msgid_plural ", %s of them over their reply target"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of overdue inquiries, 2: reply target like "2 h"
+#: src/inbox/components/Header.js:57
+#, js-format
+msgid ", %1$s of them longer than %2$s"
+msgid_plural ", %1$s of them longer than %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/Header.js:91
+msgid "All forms in one inbox. Answer the inquiries that are waiting first."
+msgstr ""
+
+#: src/inbox/components/Header.js:97
+msgid "Export as CSV"
+msgstr ""
+
+#: src/inbox/components/Header.js:98
+msgid "Export"
+msgstr ""
+
+#: src/inbox/components/Header.js:104
+msgid "The current view with its filters"
+msgstr ""
+
+#: src/inbox/components/Header.js:105
+msgid "Export this view"
+msgstr ""
+
+#: src/inbox/components/Header.js:107
+msgid "All views, same search and filters (no spam)"
+msgstr ""
+
+#: src/inbox/components/Header.js:108
+msgid "Export all matching"
+msgstr ""
+
+#: src/inbox/components/Header.js:121
+msgid "Inquiry"
+msgstr ""
+
+#: src/inbox/components/Header.js:122
+msgid "(add by hand)"
+msgstr ""
+
+#: src/inbox/components/Header.js:128
+msgid "Key figures"
+msgstr ""
+
+#. translators: %s: signed difference, e.g. "+2"
+#: src/inbox/components/Header.js:135
+#, js-format
+msgid "%s compared with yesterday"
+msgstr ""
+
+#: src/inbox/components/Header.js:136
+msgid "Compared with yesterday up to the same time"
+msgstr ""
+
+#. translators: %s: signed percentage, e.g. "+14"
+#: src/inbox/components/Header.js:142
+#, js-format
+msgid "%s %% compared with last week"
+msgstr ""
+
+#: src/inbox/components/Header.js:142
+msgid "No inquiries last week"
+msgstr ""
+
+#: src/inbox/components/Header.js:143
+msgid "Compared with last week up to the same day and time"
+msgstr ""
+
+#. translators: %s: number of overdue inquiries
+#: src/inbox/components/Header.js:153
+#, js-format
+msgid "%s overdue"
+msgid_plural "%s overdue"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/Header.js:156
+msgid "None overdue"
+msgstr ""
+
+#: src/inbox/components/Header.js:158
+msgid "Show inquiries that need a reply"
+msgstr ""
+
+#: src/inbox/components/Header.js:161
+msgid "Response time (median)"
+msgstr ""
+
+#. translators: %s: reply target like "2 h"
+#: src/inbox/components/Header.js:164
+#, js-format
+msgid "Target: under %s"
+msgstr ""
+
+#: src/inbox/components/Header.js:165
+msgid "Median time to the first reply, last 30 days"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:28
+msgid "Earlier this week"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:29
+msgid "Older"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:75
+msgid "No inquiries match these filters."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:77
+msgid "Clear filters"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:87
+msgid "No inquiries yet"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:88
+msgid "Send a test inquiry through one of your forms to start the inbox."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:92
+msgid "Create a test inquiry"
+msgstr ""
+
+#. translators: %s: form plugin name
+#: src/inbox/components/InquiryList.js:99
+#, js-format
+msgid "Open %s forms"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:108
+msgid "All caught up!"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:109
+msgid "Nothing overdue."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:109
+msgid "Every inquiry was answered within the reply target."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:111
+msgid "No offers to follow up."
+msgstr ""
+
+#. translators: %d: days
+#: src/inbox/components/InquiryList.js:114
+#, js-format
+msgid "Offers without an answer for more than %d day appear here."
+msgid_plural "Offers without an answer for more than %d days appear here."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/InquiryList.js:118
+msgid "No spam."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:118
+msgid "Suspicious submissions are moved here automatically."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:120
+msgid "Nothing here yet."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:131
+msgid "Loading inquiries"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:166
+#: src/shared/Chips.js:49
+msgid "Waiting longer than the reply target"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:167
+msgid "Overdue:"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:172
+msgid "Follow up"
+msgstr ""
+
+#. translators: %s: guest name
+#: src/inbox/components/InquiryList.js:196
+#, js-format
+msgid "Select inquiry from %s"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:212
+msgid "Unread"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:227
+msgid "Read from the form's notification email. Check the details."
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:228
+msgid "From email"
+msgstr ""
+
+#: src/inbox/components/InquiryList.js:236
+msgid "No date"
+msgstr ""
+
+#. translators: %s: number of inquiries
+#: src/inbox/components/InquiryList.js:297
+#, js-format
+msgid "%s inquiry"
+msgid_plural "%s inquiries"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: shown, 2: total
+#: src/inbox/components/InquiryList.js:317
+#, js-format
+msgid "Load more (%1$s of %2$s shown)"
+msgstr ""
+
+#. translators: %s: number of inquiries
+#: src/inbox/components/InquiryList.js:327
+#, js-format
+msgid "All %s inquiry shown."
+msgid_plural "All %s inquiries shown."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/ListToolbar.js:10
+msgid "Waiting time"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:11
+msgid "Newest first"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:12
+msgid "Arrival date"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:13
+msgid "Highest value"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:20
+msgid "No grouping"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:48
+msgid "Search inquiries"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:56
+msgid "Name, email, phone, message …"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:62
+msgid "Sort"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:63
+msgid "Group by"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:69
+#: src/inbox/components/ListToolbar.js:72
+msgid "Compact list"
+msgstr ""
+
+#. translators: 1: shown, 2: total number of inquiries, 3: density name
+#: src/inbox/components/ListToolbar.js:87
+#, js-format
+msgid "%1$s of %2$s inquiry · %3$s"
+msgid_plural "%1$s of %2$s inquiries · %3$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/ListToolbar.js:90
+msgid "Compact"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:90
+msgid "Comfortable"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:96
+#: src/inbox/views.js:46
+msgid "All"
+msgstr ""
+
+#: src/inbox/components/ListToolbar.js:97
+msgid "(select all loaded inquiries)"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:15
+msgid "Other"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:53
+msgid "Automatic (from the message)"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:58
+msgid "New inquiry"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:61
+msgid "For inquiries by phone, at the desk or by email. They appear in the inbox like form inquiries."
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:63
+msgid "How did the inquiry come in?"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:79
+msgid "Needed to reply from the inbox."
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:80
+msgid "What does the guest want?"
+msgstr ""
+
+#: src/inbox/components/NewInquiry.js:95
+msgid "Save inquiry"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:52
+msgid "Blank"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:66
+msgid "Switching the language replaces your text with the template in that language. Continue?"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:87
+msgid "Write a reply"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:89
+msgid "Close the reply"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:93
+msgid "Send to"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:96
+msgid "Replies from the guest go to …"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:100
+msgid "Your own address, so the answer reaches you directly."
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:104
+#: src/settings/SegmentEditor.js:150
+msgid "Reply template"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:111
+#: src/settings/SegmentEditor.js:151
+msgid "Guest language"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:118
+#: src/settings/SegmentEditor.js:158
+msgid "Subject"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:136
+msgid "Your signature is already at the end of the text. Change it under Settings → Language & signature."
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:140
+msgid "The text still contains “…”: fill in the missing details (e.g. dates or your offer) before sending."
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:149
+msgid "Sending…"
+msgstr ""
+
+#: src/inbox/components/ReplyComposer.js:149
+msgid "Send reply"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:11
+#: src/inbox/components/SourceCard.js:58
+msgid "Medium"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:13
+msgid "Keyword"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:14
+msgid "Ad content"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:22
+#: src/inbox/components/SourceCard.js:61
+msgid "Visit"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:29
+msgid "No source data. The visitor did not consent to tracking, blocked scripts, or the form was submitted before the tracking script ran."
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:35
+msgid "Direct visit (no campaign, no referrer)."
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:99
+msgid "Where did the inquiry come from?"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:100
+msgid "First and last contact, used to credit the inquiry to a channel."
+msgstr ""
+
+#. translators: %s: channel
+#: src/inbox/components/SourceCard.js:105
+#, js-format
+msgid "Last contact: %s"
+msgstr ""
+
+#. translators: %s: channel
+#: src/inbox/components/SourceCard.js:112
+#, js-format
+msgid "First contact: %s"
+msgstr ""
+
+#. translators: %d: days
+#: src/inbox/components/SourceCard.js:119
+#, js-format
+msgid "%d day before"
+msgid_plural "%d days before"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/inbox/components/SourceCard.js:140
+msgid "All tracking details"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:149
+msgid "Last contact"
+msgstr ""
+
+#: src/inbox/components/SourceCard.js:152
+msgid "First contact"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:11
+msgid "System"
+msgstr ""
+
+#. translators: %s: segment
+#: src/inbox/components/Timeline.js:23
+#, js-format
+msgid "Sorted into %s: no rule matched"
+msgstr ""
+
+#. translators: 1: keyword, 2: form field label, e.g. "Betreff"
+#: src/inbox/components/Timeline.js:30
+#, js-format
+msgid "keyword “%1$s” in the field “%2$s”"
+msgstr ""
+
+#. translators: %s: keyword
+#: src/inbox/components/Timeline.js:36
+#, js-format
+msgid "keyword “%s” in the answers"
+msgstr ""
+
+#. translators: %s: keyword
+#: src/inbox/components/Timeline.js:39
+#, js-format
+msgid "keyword “%s” in the message"
+msgstr ""
+
+#. translators: %s: field name
+#: src/inbox/components/Timeline.js:43
+#, js-format
+msgid "form field “%s”"
+msgstr ""
+
+#. translators: %s: form name rule
+#: src/inbox/components/Timeline.js:46
+#, js-format
+msgid "form name matches “%s”"
+msgstr ""
+
+#. translators: %s: segment
+#: src/inbox/components/Timeline.js:49
+#, js-format
+msgid "Sorted into %s (demo data)"
+msgstr ""
+
+#. translators: %s: segment
+#: src/inbox/components/Timeline.js:52
+#, js-format
+msgid "Sorted into %s"
+msgstr ""
+
+#. translators: 1: segment, 2: reason
+#: src/inbox/components/Timeline.js:55
+#, js-format
+msgid "Sorted into %1$s: %2$s"
+msgstr ""
+
+#. translators: 1: score, 2: second-best segment, 3: its score
+#: src/inbox/components/Timeline.js:60
+#, js-format
+msgid "(score %1$d; next: %2$s %3$d)"
+msgstr ""
+
+#. translators: %d: score
+#: src/inbox/components/Timeline.js:65
+#, js-format
+msgid "(score %d)"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:68
+msgid "uncertain: nothing in the message matched, please check the segment"
+msgstr ""
+
+#. translators: 1: user, 2: source, e.g. "Phone"
+#: src/inbox/components/Timeline.js:87
+#, js-format
+msgid "Entered by %1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: form name, e.g. "Fluent Forms: Contact"
+#: src/inbox/components/Timeline.js:94
+#, js-format
+msgid "Not captured directly – saved from the notification email of “%s”"
+msgstr ""
+
+#. translators: %s: email subject used as form name
+#: src/inbox/components/Timeline.js:100
+#, js-format
+msgid "Captured from the notification email “%s”"
+msgstr ""
+
+#. translators: %s: form name
+#: src/inbox/components/Timeline.js:105
+#, js-format
+msgid "Received via “%s”"
+msgstr ""
+
+#. translators: %s: segment
+#: src/inbox/components/Timeline.js:112
+#, js-format
+msgid "Segment chosen by hand: %s"
+msgstr ""
+
+#. translators: %s: reasons
+#: src/inbox/components/Timeline.js:120
+#, js-format
+msgid "Spam signals: %s"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:121
+msgid "marked as spam by the form plugin"
+msgstr ""
+
+#. translators: %s: user
+#: src/inbox/components/Timeline.js:134
+#, js-format
+msgid "%s updated the value"
+msgstr ""
+
+#. translators: 1: user, 2: old status, 3: new status
+#: src/inbox/components/Timeline.js:137
+#, js-format
+msgid "%1$s changed status from %2$s to %3$s"
+msgstr ""
+
+#. translators: %s: former user
+#: src/inbox/components/Timeline.js:151
+#, js-format
+msgid "Unassigned automatically: %s was deleted"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:151
+#: src/inbox/components/Timeline.js:153
+msgid "a user"
+msgstr ""
+
+#. translators: %s: user
+#: src/inbox/components/Timeline.js:153
+#, js-format
+msgid "Unassigned automatically: %s no longer has inbox access"
+msgstr ""
+
+#. translators: 1: user, 2: assignee
+#: src/inbox/components/Timeline.js:160
+#, js-format
+msgid "%1$s assigned this to %2$s"
+msgstr ""
+
+#. translators: %s: user
+#: src/inbox/components/Timeline.js:162
+#, js-format
+msgid "%s removed the assignment"
+msgstr ""
+
+#. translators: 1: user, 2: deleted segment (internal name), 3: new segment
+#: src/inbox/components/Timeline.js:170
+#, js-format
+msgid "%1$s deleted the segment “%2$s”; this inquiry moved to %3$s"
+msgstr ""
+
+#. translators: 1: user, 2: old segment, 3: new segment
+#: src/inbox/components/Timeline.js:181
+#, js-format
+msgid "%1$s moved this from %2$s to %3$s"
+msgstr ""
+
+#. translators: 1: user, 2: subject
+#: src/inbox/components/Timeline.js:195
+#, js-format
+msgid "%1$s sent a reply: “%2$s”"
+msgstr ""
+
+#. translators: %s: user
+#: src/inbox/components/Timeline.js:201
+#, js-format
+msgid "%s sent a reply"
+msgstr ""
+
+#. translators: %s: source, e.g. outlook
+#: src/inbox/components/Timeline.js:212
+#, js-format
+msgid "Reply reported by %s"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:212
+msgid "an integration"
+msgstr ""
+
+#. translators: %s: user
+#: src/inbox/components/Timeline.js:218
+#, js-format
+msgid "%s marked this as replied"
+msgstr ""
+
+#. translators: %s: email address
+#: src/inbox/components/Timeline.js:224
+#, js-format
+msgid "Notification sent to %s"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:263
+msgid "Hide message"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:263
+msgid "Show message"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:291
+msgid "Notes & history"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:292
+msgid "Internal notes are never sent to the guest."
+msgstr ""
+
+#: src/inbox/components/Timeline.js:297
+msgid "Internal note"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:299
+msgid "Only for your team: e.g. viewing agreed by phone …"
+msgstr ""
+
+#: src/inbox/components/Timeline.js:306
+msgid "Add note"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:25
+msgid "Could not save the view."
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:40
+msgid "e.g. Weddings from Google Ads"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:41
+msgid "Saves the current filters and sorting. Only you see your views."
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:51
+#: src/inbox/components/ViewTabs.js:118
+#: src/inbox/components/ViewTabs.js:163
+msgid "Save view"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:61
+msgid "Views"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:98
+#: src/inbox/components/ViewTabs.js:101
+msgid "Saved views"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:101
+msgid "No saved views yet"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:115
+msgid "Change a filter first, then save it as a view."
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:118
+#: src/settings/SettingsApp.js:509
+msgid "Save changes"
+msgstr ""
+
+#. translators: %s: view name
+#: src/inbox/components/ViewTabs.js:125
+#, js-format
+msgid "Options for view “%s”"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:139
+msgid "Rename"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:147
+msgid "Save as new view"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:156
+msgid "Delete view"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:167
+msgid "Rename view"
+msgstr ""
+
+#: src/inbox/components/ViewTabs.js:167
+msgid "Save changes to view"
+msgstr ""
+
+#: src/inbox/components/WonValueModal.js:28
+msgid "What is it worth? Optional, but it lets you see revenue by channel in the reports."
+msgstr ""
+
+#: src/inbox/components/WonValueModal.js:39
+msgid "Please enter a positive number."
+msgstr ""
+
+#: src/inbox/components/WonValueModal.js:54
+msgid "Skip value"
+msgstr ""
+
+#: src/inbox/components/WonValueModal.js:57
+msgid "Save"
+msgstr ""
+
+#: src/inbox/views.js:42
+msgid "Needs reply"
+msgstr ""
+
+#: src/inbox/views.js:43
+msgid "Overdue"
+msgstr ""
+
+#: src/inbox/views.js:44
+msgid "Offers waiting for the guest. “Follow up” marks those without an answer for a few days."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:15
+msgid "Newsletter form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:16
+msgid "Login form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:17
+msgid "Registration form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:18
+msgid "Search form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:19
+msgid "Comment form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:20
+msgid "Password form"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:48
+msgid "Not yet"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:55
+msgid "No email captured yet. Each new set of form fields appears here as its own form."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:56
+msgid "No forms found yet. Forms you create in this plugin appear here automatically."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:66
+msgid "Captured"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:67
+msgid "Last captured"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:68
+#: src/settings/FormPluginsTab.js:253
+msgid "Capture"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:80
+msgid "Detected automatically. Switch it on if this form collects inquiries."
+msgstr ""
+
+#. translators: %s: e.g. "Newsletter form"
+#: src/settings/FormPluginsTab.js:83
+#, js-format
+msgid "%s – off by default"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:88
+msgid "Only known from inquiries"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:89
+msgid "Own field mapping"
+msgstr ""
+
+#. translators: %s: form name
+#: src/settings/FormPluginsTab.js:107
+#, js-format
+msgid "Capture “%s”"
+msgstr ""
+
+#. translators: 1: installed version, 2: highest tested version
+#: src/settings/FormPluginsTab.js:134
+#, js-format
+msgid "Version %1$s · tested up to %2$s"
+msgstr ""
+
+#. translators: %s: date
+#: src/settings/FormPluginsTab.js:149
+#, js-format
+msgid "installed since %s"
+msgstr ""
+
+#. translators: %s: plugin name
+#: src/settings/FormPluginsTab.js:162
+#, js-format
+msgid "Check %s now"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:166
+msgid "Check now"
+msgstr ""
+
+#. translators: %s: date and time
+#: src/settings/FormPluginsTab.js:183
+#, js-format
+msgid "Connection works. Last checked %s."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:186
+msgid "Connection works."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:205
+msgid "Check finished. The status below is up to date."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:238
+msgid "Active"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:238
+msgid "Not active"
+msgstr ""
+
+#. translators: %s: plugin version
+#: src/settings/FormPluginsTab.js:244
+#, js-format
+msgid "Not yet checked with version %s"
+msgstr ""
+
+#. translators: %s: number of forms
+#: src/settings/FormPluginsTab.js:262
+#, js-format
+msgid "%s form"
+msgid_plural "%s forms"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of captured inquiries
+#: src/settings/FormPluginsTab.js:268
+#, js-format
+msgid "%s inquiry captured"
+msgid_plural "%s inquiries captured"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of forms
+#: src/settings/FormPluginsTab.js:275
+#, js-format
+msgid "%s form not captured"
+msgid_plural "%s forms not captured"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/settings/FormPluginsTab.js:282
+msgid "Hide forms"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:282
+msgid "Show forms"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:294
+msgid "Submissions from these form plugins are captured automatically. Your forms do not need to be changed. Newsletter, login, registration, search and comment forms are left out unless you switch them on."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:297
+msgid "Detected form plugins"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:302
+msgid "No supported form plugin is active. Install one of the plugins below, or switch on the email fallback for other forms."
+msgstr ""
+
+#. translators: %s: list of plugin names
+#: src/settings/FormPluginsTab.js:309
+#, js-format
+msgid "Also supported when installed: %s."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:316
+msgid "Inquiry Inbox Pro adds field mapping per form, universal capture for any other form and an inbound webhook for CRMs and booking tools."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:318
+msgid "Health check"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:320
+msgid "Inquiry Inbox checks the connection to each form plugin after every plugin update and once a day. If a form plugin sends its notification email but the submission was not captured, the inquiry is saved from the email and you are notified."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:329
+msgid "Check all now"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:338
+msgid "Warn when a form has captured nothing for (days)"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:339
+msgid "Only forms that usually get inquiries are watched: the warning is based on the form’s average over the last 30 days, so quiet forms do not cause false alarms."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:347
+msgid "Email me when a submission was not captured directly"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:348
+msgid "Sent to the site address and the fallback address, at most once a day per form plugin. The email names the plugin, the form and the plugin version, never the visitor’s details."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:356
+msgid "Hide history"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:356
+msgid "Show history"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:372
+msgid "Spam found by the form plugin"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:376
+msgid "Submissions the form plugin marked as spam (honeypot, reCAPTCHA, Akismet)"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:379
+msgid "Keep in the Spam view (no alerts)"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:380
+msgid "Do not capture"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:383
+msgid "Most plugins reject spam before it is stored; this applies to the spam they keep (for example Akismet in Fluent Forms, Forminator, Everest Forms, Formidable and Gravity Forms)."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:387
+msgid "Email fallback for other forms"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:391
+msgid "Capture inquiries from form notification emails"
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:392
+msgid "For form plugins without their own connection: when a form on your website sends its notification email to you or your team, Inquiry Inbox reads the “Label: value” lines and creates an inquiry marked “Captured from email”. The email itself is sent as before. Forms with a connection above are never captured twice, and the same email address with the same message within 60 seconds counts as one inquiry."
+msgstr ""
+
+#: src/settings/FormPluginsTab.js:401
+msgid "Fields read from an email are less reliable than a direct connection: check names, dates and the message of these inquiries. Only emails sent to the site address, the fallback address or a team member while a visitor submits a form are read."
+msgstr ""
+
+#. translators: %s: number of segments
+#: src/settings/IndustryPanel.js:16
+#, js-format
+msgid "%s segment added"
+msgid_plural "%s segments added"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of segments
+#: src/settings/IndustryPanel.js:20
+#, js-format
+msgid "%s segment shown again"
+msgid_plural "%s segments shown again"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of segments
+#: src/settings/IndustryPanel.js:24
+#, js-format
+msgid "%s segment hidden"
+msgid_plural "%s segments hidden"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/settings/IndustryPanel.js:27
+msgid "Inquiry fields, reply targets and report words were updated. Existing inquiries keep their segment and fields."
+msgstr ""
+
+#: src/settings/IndustryPanel.js:28
+msgid "Inquiry fields, reply targets and report words were updated. No segment had to change."
+msgstr ""
+
+#: src/settings/IndustryPanel.js:38
+msgid "Industry presets"
+msgstr ""
+
+#: src/settings/IndustryPanel.js:40
+msgid "Each preset brings its segments with keywords, inquiry fields, reply templates (German and English), reply targets and report words. Combine several, e.g. Hotel and Event location. Switching later keeps everything: segments you no longer need are only hidden."
+msgstr ""
+
+#. translators: %s: duration, e.g. 1 h
+#: src/settings/IndustryPanel.js:53
+#, js-format
+msgid "Fastest reply target: %s"
+msgstr ""
+
+#: src/settings/IndustryPanel.js:64
+msgid "Apply presets"
+msgstr ""
+
+#: src/settings/IndustryPanel.js:67
+msgid "Save or discard your other changes first."
+msgstr ""
+
+#. translators: %s: duration, e.g. 2 h
+#: src/settings/SegmentEditor.js:46
+#, js-format
+msgid "Default (%s)"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:68
+msgid "(unnamed)"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:72
+msgid "Used when no rule matches"
+msgstr ""
+
+#. translators: %d: number of keywords
+#: src/settings/SegmentEditor.js:75
+#, js-format
+msgid "%d keywords"
+msgstr ""
+
+#. translators: %s: duration, e.g. 1 h
+#: src/settings/SegmentEditor.js:78
+#, js-format
+msgid "reply within %s"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:82
+msgid "Preset"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:86
+msgid "Move up"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:87
+msgid "Move down"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:100
+msgid "Rename it if you like. As long as you keep the default name, it follows the admin language."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:104
+msgid "Colour"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:112
+#: src/settings/SettingsApp.js:213
+msgid "Reply target"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:113
+msgid "After this time an unanswered inquiry counts as overdue."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:125
+msgid "Specific topic"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:126
+msgid "A keyword match gives a bonus, so this segment wins over general ones (e.g. a wedding inquiry that also asks for rooms)."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:134
+msgid "Keywords in the message or answers"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:135
+msgid "Inquiries containing one of these words go straight to Spam."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:135
+msgid "Strongest signal: 10 points in the message, 5 in a subject field, 3 in other answers. Comma separated, English and German."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:142
+msgid "Form name contains"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:142
+msgid "For forms that only collect one kind of inquiry: always enough to sort there (1 point, breaks ties)."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:143
+msgid "Field name or label contains"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:143
+msgid "Medium signal, e.g. \"anreise\" (2 points each)."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:162
+msgid "Placeholders: {name}, {email}, {phone}, {arrival}, {departure}, {guests}, {signature} (from Settings → Replies & language), {sender_name}, {hotel_name} and every inquiry field, e.g. {zimmertyp}, {objekt_id}, {menge}."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:172
+msgid "Show again"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:172
+msgid "Hide segment"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:175
+#: src/settings/SegmentEditor.js:319
+msgid "Delete segment"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:177
+msgid "Hidden segments take no new inquiries and are not offered in the inbox; existing inquiries keep them."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:219
+msgid "New segment"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:254
+msgid "Add your own segment"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:256
+msgid "Name, colour, keywords, form and field rules, reply target and reply templates – all in one place."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:276
+msgid "Hidden segments"
+msgstr ""
+
+#. translators: %s: segment
+#: src/settings/SegmentEditor.js:281
+#, js-format
+msgid "Delete “%s”?"
+msgstr ""
+
+#. translators: 1: number of inquiries, 2: segment
+#: src/settings/SegmentEditor.js:287
+#, js-format
+msgid "%1$s inquiry is in “%2$s”. It moves to the segment you choose when you save."
+msgid_plural "%1$s inquiries are in “%2$s”. They move to the segment you choose when you save."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/settings/SegmentEditor.js:294
+msgid "Move inquiries to"
+msgstr ""
+
+#: src/settings/SegmentEditor.js:301
+msgid "No inquiries are in this segment."
+msgstr ""
+
+#: src/settings/SegmentEditor.js:303
+msgid "To keep it for old inquiries, hide it instead."
+msgstr ""
+
+#: src/settings/SettingsApp.js:78
+#: src/settings/SettingsApp.js:505
+msgid "Adapt Inquiry Inbox to the way your business works."
+msgstr ""
+
+#: src/settings/SettingsApp.js:82
+msgid "The settings could not be loaded"
+msgstr ""
+
+#: src/settings/SettingsApp.js:129
+msgid "Settings saved."
+msgstr ""
+
+#: src/settings/SettingsApp.js:159
+msgid "Segments reset to the preset."
+msgstr ""
+
+#: src/settings/SettingsApp.js:175
+msgid "General"
+msgstr ""
+
+#: src/settings/SettingsApp.js:175
+msgid "Reply target, follow-ups, notifications and export."
+msgstr ""
+
+#: src/settings/SettingsApp.js:176
+msgid "Language & signature"
+msgstr ""
+
+#: src/settings/SettingsApp.js:176
+msgid "Guest language, sender details and signatures of replies."
+msgstr ""
+
+#: src/settings/SettingsApp.js:177
+msgid "Segments & templates"
+msgstr ""
+
+#: src/settings/SettingsApp.js:177
+msgid "How inquiries are sorted, who is responsible and the reply templates."
+msgstr ""
+
+#: src/settings/SettingsApp.js:178
+msgid "Team"
+msgstr ""
+
+#: src/settings/SettingsApp.js:178
+msgid "Who may see inquiries."
+msgstr ""
+
+#: src/settings/SettingsApp.js:179
+msgid "Privacy"
+msgstr ""
+
+#: src/settings/SettingsApp.js:179
+msgid "Consent, retention and anonymisation."
+msgstr ""
+
+#: src/settings/SettingsApp.js:180
+msgid "Form plugins"
+msgstr ""
+
+#: src/settings/SettingsApp.js:180
+msgid "Which plugins and forms are captured, spam, the email fallback and duplicate emails."
+msgstr ""
+
+#: src/settings/SettingsApp.js:219
+msgid "Mark inquiries as overdue after (minutes)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:220
+msgid "Overdue inquiries turn red in the list. Default: 120 (2 hours)."
+msgstr ""
+
+#: src/settings/SettingsApp.js:228
+msgid "Default currency for booking values"
+msgstr ""
+
+#: src/settings/SettingsApp.js:240
+msgid "Follow up on offers after (days)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:241
+msgid "Inquiries in \"Offer sent\" for longer than this appear in the Follow up view. Default: 3."
+msgstr ""
+
+#: src/settings/SettingsApp.js:247
+msgid "CSV export"
+msgstr ""
+
+#: src/settings/SettingsApp.js:251
+msgid "Column separator"
+msgstr ""
+
+#: src/settings/SettingsApp.js:252
+msgid "Automatic uses a semicolon for German, Austrian, Swiss and Croatian sites (what Excel expects there) and a comma otherwise."
+msgstr ""
+
+#: src/settings/SettingsApp.js:255
+msgid "Automatic (by site language)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:256
+msgid "Semicolon ( ; )"
+msgstr ""
+
+#: src/settings/SettingsApp.js:257
+msgid "Comma ( , )"
+msgstr ""
+
+#: src/settings/SettingsApp.js:263
+msgid "Notifications"
+msgstr ""
+
+#: src/settings/SettingsApp.js:267
+msgid "Email about each new inquiry"
+msgstr ""
+
+#: src/settings/SettingsApp.js:276
+msgid "Email address for new inquiries"
+msgstr ""
+
+#: src/settings/SettingsApp.js:277
+msgid "Leave empty to use the site admin email."
+msgstr ""
+
+#: src/settings/SettingsApp.js:284
+msgid "Inquiry Inbox Pro adds phone, Slack, Teams and Telegram alerts, reminders, escalation steps and a webhook."
+msgstr ""
+
+#: src/settings/SettingsApp.js:291
+msgid "Each new inquiry is scored against every segment and goes to the highest score: a keyword in the message counts 10 points, in a subject field 5 and in other answers 3; \"specific topic\" segments get a bonus of 30 when a keyword matches in the message or subject; field names count 2 points and a form-name rule 1 point. A segment needs at least 3 points or a matching form-name rule, otherwise the inquiry goes to \"Other\". On a tie, the segment higher in the list wins. The activity log of every inquiry shows why it was sorted where it is. Use * as a wildcard: \"zimmer*\" matches Zimmerpreis, \"*zimmer\" matches Doppelzimmer. Case and umlauts are ignored."
+msgstr ""
+
+#: src/settings/SettingsApp.js:314
+msgid "Reset segments to a preset…"
+msgstr ""
+
+#: src/settings/SettingsApp.js:317
+msgid "Inquiry Inbox Pro adds your own inquiry fields (e.g. room type or budget), a default priority and a responsible person per segment."
+msgstr ""
+
+#: src/settings/SettingsApp.js:324
+msgid "Give reception staff the \"Inquiry Agent\" role: they can see and answer inquiries but cannot edit pages, posts or settings."
+msgstr ""
+
+#: src/settings/SettingsApp.js:325
+msgid "Add a user"
+msgstr ""
+
+#: src/settings/SettingsApp.js:327
+msgid "Roles with inbox access"
+msgstr ""
+
+#: src/settings/SettingsApp.js:333
+msgid "Always has access."
+msgstr ""
+
+#: src/settings/SettingsApp.js:339
+msgid "Only administrators can change these settings."
+msgstr ""
+
+#: src/settings/SettingsApp.js:341
+msgid "Inquiry Inbox Pro adds assignment, “Take over”, teams with working hours and substitutes, and reports per team."
+msgstr ""
+
+#: src/settings/SettingsApp.js:347
+msgid "Cookie consent"
+msgstr ""
+
+#: src/settings/SettingsApp.js:351
+msgid "Wait for consent before tracking the source"
+msgstr ""
+
+#: src/settings/SettingsApp.js:352
+msgid "Turn on if your site uses a cookie banner. Inquiries are always saved; without consent their source shows as \"No data\"."
+msgstr ""
+
+#: src/settings/SettingsApp.js:368
+msgid "Stored data"
+msgstr ""
+
+#: src/settings/SettingsApp.js:372
+msgid "IP addresses"
+msgstr ""
+
+#: src/settings/SettingsApp.js:375
+msgid "Do not store (recommended)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:376
+msgid "Store anonymised (last part removed)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:384
+msgid "When erasing personal data (Tools → Erase Personal Data)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:385
+msgid "Anonymise removes name, email, phone, message, all form fields, click IDs, IP, notes and reply texts, and keeps segment, channel, campaign, status, value, dates and guest count, so reports stay correct."
+msgstr ""
+
+#: src/settings/SettingsApp.js:388
+msgid "Anonymise (keep statistics)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:389
+msgid "Delete completely"
+msgstr ""
+
+#: src/settings/SettingsApp.js:399
+msgid "Delete closed inquiries after (days)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:400
+msgid "Booked/Won, Lost and Spam inquiries are deleted this many days after their last change. 0 = keep forever."
+msgstr ""
+
+#: src/settings/SettingsApp.js:408
+msgid "Delete all inquiries and settings when the plugin is deleted"
+msgstr ""
+
+#: src/settings/SettingsApp.js:414
+msgid "Guests can request their data: use Tools → Export Personal Data / Erase Personal Data with their email address."
+msgstr ""
+
+#: src/settings/SettingsApp.js:422
+msgid "Replies to guests are written in the guest's language, independent of the language of this admin screen. German templates use the formal \"Sie\"."
+msgstr ""
+
+#: src/settings/SettingsApp.js:427
+msgid "Default guest language"
+msgstr ""
+
+#: src/settings/SettingsApp.js:428
+msgid "Can be changed for each inquiry in the reply box."
+msgstr ""
+
+#: src/settings/SettingsApp.js:431
+msgid "Same as the site language"
+msgstr ""
+
+#: src/settings/SettingsApp.js:438
+msgid "Signature"
+msgstr ""
+
+#: src/settings/SettingsApp.js:440
+msgid "Hotel name"
+msgstr ""
+
+#: src/settings/SettingsApp.js:442
+msgid "Website"
+msgstr ""
+
+#: src/settings/SettingsApp.js:447
+msgid "Signature (Deutsch)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:454
+msgid "Signature (English)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:461
+msgid "Placeholders: {sender_name} (display name of the person replying), {hotel_name}, {hotel_phone}, {website}. Lines with an empty placeholder are left out. Templates insert the signature with {signature}."
+msgstr ""
+
+#: src/settings/SettingsApp.js:477
+msgid "Duplicate emails"
+msgstr ""
+
+#: src/settings/SettingsApp.js:481
+msgid "Turn off the form plugins' own admin emails (Inquiry Inbox notifications only)"
+msgstr ""
+
+#: src/settings/SettingsApp.js:482
+msgid "Contact Form 7 and WPForms stop emailing the hotel; you get the Inquiry Inbox notification instead. Confirmation emails to the guest are never turned off. Switch this off again at any time to restore the original emails."
+msgstr ""
+
+#: src/settings/SettingsApp.js:490
+msgid "From now on, new inquiries are announced only by Inquiry Inbox. Make sure the email for new inquiries is correct (General → Notifications)."
+msgstr ""
+
+#: src/settings/SettingsApp.js:491
+msgid "Careful: Inquiry Inbox notifications are switched off (General → Notifications). With this setting on, nobody gets an email about new inquiries."
+msgstr ""
+
+#: src/settings/SettingsApp.js:509
+msgid "Saved"
+msgstr ""
+
+#: src/settings/SettingsApp.js:528
+msgid "Settings sections"
+msgstr ""
+
+#: src/settings/SettingsApp.js:552
+#: src/settings/SettingsApp.js:560
+msgid "Unsaved changes"
+msgstr ""
+
+#: src/settings/SettingsApp.js:552
+msgid "All changes saved"
+msgstr ""
+
+#: src/settings/SettingsApp.js:562
+msgid "Save settings"
+msgstr ""
+
+#: src/settings/SettingsApp.js:567
+msgid "Reset segments?"
+msgstr ""
+
+#: src/settings/SettingsApp.js:568
+msgid "This replaces all segments, keywords, reply targets and templates with the presets of the chosen industries. Your own segments are removed. Existing inquiries keep their segment."
+msgstr ""
+
+#: src/settings/SettingsApp.js:577
+msgid "Reset segments"
+msgstr ""
+
+#: src/shared/Chips.js:50
+msgid "Waiting for a reply"
+msgstr ""
+
+#. translators: %d: days
+#: src/shared/format.js:101
+#, js-format
+msgid "%d d"
+msgstr ""
+
+#: src/shared/ProHint.js:21
+#: src/shared/ProHint.js:45
+msgid "Learn more"
+msgstr ""
+
+#: src/shared/ProHint.js:22
+#: src/shared/ProHint.js:46
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/shared/ProHint.js:42
+msgid "Never miss an inquiry: Inquiry Inbox Pro alerts your team on phones, Slack, Teams or Telegram, escalates unanswered inquiries step by step and shows which channels bring bookings."
+msgstr ""
+
+#: src/shared/ProHint.js:50
+msgid "Close and do not show again"
+msgstr ""
+
+#: src/shared/ProHint.js:60
+msgid "Inquiry Inbox 1.0 is now the free Inquiry Inbox plus Inquiry Inbox Pro. Your data was moved; please check which features of this site need Pro."
+msgstr ""
+
+#: src/shared/ProHint.js:61
+msgid "Open the update check"
+msgstr ""
